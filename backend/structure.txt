@@ -1,0 +1,3867 @@
+Folder PATH listing for volume Acer
+Volume serial number is 000000A8 98CE:8F52
+C:.
+¦   .env
+¦   .env.example
+¦   .python-version
+¦   alembic.ini
+¦   pyproject.toml
+¦   README.md
+¦   structure.txt
+¦   uv.lock
+¦   
++---.venv
+¦   ¦   .gitignore
+¦   ¦   .lock
+¦   ¦   CACHEDIR.TAG
+¦   ¦   pyvenv.cfg
+¦   ¦   
+¦   +---include
+¦   ¦   +---site
+¦   ¦       +---python3.13
+¦   ¦           +---greenlet
+¦   ¦                   greenlet.h
+¦   ¦                   
+¦   +---Lib
+¦   ¦   +---site-packages
+¦   ¦       ¦   six.py
+¦   ¦       ¦   typing_extensions.py
+¦   ¦       ¦   _cffi_backend.cp313-win_amd64.pyd
+¦   ¦       ¦   _virtualenv.pth
+¦   ¦       ¦   _virtualenv.py
+¦   ¦       ¦   
+¦   ¦       +---alembic
+¦   ¦       ¦   ¦   command.py
+¦   ¦       ¦   ¦   config.py
+¦   ¦       ¦   ¦   context.py
+¦   ¦       ¦   ¦   context.pyi
+¦   ¦       ¦   ¦   environment.py
+¦   ¦       ¦   ¦   migration.py
+¦   ¦       ¦   ¦   op.py
+¦   ¦       ¦   ¦   op.pyi
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   __main__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---autogenerate
+¦   ¦       ¦   ¦   ¦   api.py
+¦   ¦       ¦   ¦   ¦   render.py
+¦   ¦       ¦   ¦   ¦   rewriter.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---compare
+¦   ¦       ¦   ¦   ¦   ¦   comments.py
+¦   ¦       ¦   ¦   ¦   ¦   constraints.py
+¦   ¦       ¦   ¦   ¦   ¦   schema.py
+¦   ¦       ¦   ¦   ¦   ¦   server_defaults.py
+¦   ¦       ¦   ¦   ¦   ¦   tables.py
+¦   ¦       ¦   ¦   ¦   ¦   types.py
+¦   ¦       ¦   ¦   ¦   ¦   util.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           comments.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           constraints.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           schema.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           server_defaults.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           tables.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           types.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           util.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           api.cpython-313.pyc
+¦   ¦       ¦   ¦           render.cpython-313.pyc
+¦   ¦       ¦   ¦           rewriter.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---ddl
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   impl.py
+¦   ¦       ¦   ¦   ¦   mssql.py
+¦   ¦       ¦   ¦   ¦   mysql.py
+¦   ¦       ¦   ¦   ¦   oracle.py
+¦   ¦       ¦   ¦   ¦   postgresql.py
+¦   ¦       ¦   ¦   ¦   sqlite.py
+¦   ¦       ¦   ¦   ¦   _autogen.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           impl.cpython-313.pyc
+¦   ¦       ¦   ¦           mssql.cpython-313.pyc
+¦   ¦       ¦   ¦           mysql.cpython-313.pyc
+¦   ¦       ¦   ¦           oracle.cpython-313.pyc
+¦   ¦       ¦   ¦           postgresql.cpython-313.pyc
+¦   ¦       ¦   ¦           sqlite.cpython-313.pyc
+¦   ¦       ¦   ¦           _autogen.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---operations
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   batch.py
+¦   ¦       ¦   ¦   ¦   ops.py
+¦   ¦       ¦   ¦   ¦   schemaobj.py
+¦   ¦       ¦   ¦   ¦   toimpl.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           batch.cpython-313.pyc
+¦   ¦       ¦   ¦           ops.cpython-313.pyc
+¦   ¦       ¦   ¦           schemaobj.cpython-313.pyc
+¦   ¦       ¦   ¦           toimpl.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---runtime
+¦   ¦       ¦   ¦   ¦   environment.py
+¦   ¦       ¦   ¦   ¦   migration.py
+¦   ¦       ¦   ¦   ¦   plugins.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           environment.cpython-313.pyc
+¦   ¦       ¦   ¦           migration.cpython-313.pyc
+¦   ¦       ¦   ¦           plugins.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---script
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   revision.py
+¦   ¦       ¦   ¦   ¦   write_hooks.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           revision.cpython-313.pyc
+¦   ¦       ¦   ¦           write_hooks.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---templates
+¦   ¦       ¦   ¦   +---async
+¦   ¦       ¦   ¦   ¦       alembic.ini.mako
+¦   ¦       ¦   ¦   ¦       env.py
+¦   ¦       ¦   ¦   ¦       README
+¦   ¦       ¦   ¦   ¦       script.py.mako
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---generic
+¦   ¦       ¦   ¦   ¦       alembic.ini.mako
+¦   ¦       ¦   ¦   ¦       env.py
+¦   ¦       ¦   ¦   ¦       README
+¦   ¦       ¦   ¦   ¦       script.py.mako
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---multidb
+¦   ¦       ¦   ¦   ¦       alembic.ini.mako
+¦   ¦       ¦   ¦   ¦       env.py
+¦   ¦       ¦   ¦   ¦       README
+¦   ¦       ¦   ¦   ¦       script.py.mako
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---pyproject
+¦   ¦       ¦   ¦   ¦       alembic.ini.mako
+¦   ¦       ¦   ¦   ¦       env.py
+¦   ¦       ¦   ¦   ¦       pyproject.toml.mako
+¦   ¦       ¦   ¦   ¦       README
+¦   ¦       ¦   ¦   ¦       script.py.mako
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---pyproject_async
+¦   ¦       ¦   ¦           alembic.ini.mako
+¦   ¦       ¦   ¦           env.py
+¦   ¦       ¦   ¦           pyproject.toml.mako
+¦   ¦       ¦   ¦           README
+¦   ¦       ¦   ¦           script.py.mako
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---testing
+¦   ¦       ¦   ¦   ¦   assertions.py
+¦   ¦       ¦   ¦   ¦   env.py
+¦   ¦       ¦   ¦   ¦   fixtures.py
+¦   ¦       ¦   ¦   ¦   requirements.py
+¦   ¦       ¦   ¦   ¦   schemacompare.py
+¦   ¦       ¦   ¦   ¦   util.py
+¦   ¦       ¦   ¦   ¦   warnings.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---plugin
+¦   ¦       ¦   ¦   ¦       bootstrap.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---suite
+¦   ¦       ¦   ¦           test_autogen_comments.py
+¦   ¦       ¦   ¦           test_autogen_computed.py
+¦   ¦       ¦   ¦           test_autogen_diffs.py
+¦   ¦       ¦   ¦           test_autogen_fks.py
+¦   ¦       ¦   ¦           test_autogen_identity.py
+¦   ¦       ¦   ¦           test_environment.py
+¦   ¦       ¦   ¦           test_op.py
+¦   ¦       ¦   ¦           _autogen_fixtures.py
+¦   ¦       ¦   ¦           __init__.py
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---util
+¦   ¦       ¦   ¦   ¦   compat.py
+¦   ¦       ¦   ¦   ¦   editor.py
+¦   ¦       ¦   ¦   ¦   exc.py
+¦   ¦       ¦   ¦   ¦   langhelpers.py
+¦   ¦       ¦   ¦   ¦   messaging.py
+¦   ¦       ¦   ¦   ¦   pyfiles.py
+¦   ¦       ¦   ¦   ¦   sqla_compat.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           compat.cpython-313.pyc
+¦   ¦       ¦   ¦           editor.cpython-313.pyc
+¦   ¦       ¦   ¦           exc.cpython-313.pyc
+¦   ¦       ¦   ¦           langhelpers.cpython-313.pyc
+¦   ¦       ¦   ¦           messaging.cpython-313.pyc
+¦   ¦       ¦   ¦           pyfiles.cpython-313.pyc
+¦   ¦       ¦   ¦           sqla_compat.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           command.cpython-313.pyc
+¦   ¦       ¦           config.cpython-313.pyc
+¦   ¦       ¦           context.cpython-313.pyc
+¦   ¦       ¦           op.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---alembic-1.18.5.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---annotated_doc
+¦   ¦       ¦   ¦   main.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           main.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---annotated_doc-0.0.4.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---annotated_types
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   test_cases.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---annotated_types-0.7.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---anyio
+¦   ¦       ¦   ¦   from_thread.py
+¦   ¦       ¦   ¦   functools.py
+¦   ¦       ¦   ¦   itertools.py
+¦   ¦       ¦   ¦   lowlevel.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   pytest_plugin.py
+¦   ¦       ¦   ¦   to_interpreter.py
+¦   ¦       ¦   ¦   to_process.py
+¦   ¦       ¦   ¦   to_thread.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---abc
+¦   ¦       ¦   ¦   ¦   _eventloop.py
+¦   ¦       ¦   ¦   ¦   _resources.py
+¦   ¦       ¦   ¦   ¦   _sockets.py
+¦   ¦       ¦   ¦   ¦   _streams.py
+¦   ¦       ¦   ¦   ¦   _subprocesses.py
+¦   ¦       ¦   ¦   ¦   _tasks.py
+¦   ¦       ¦   ¦   ¦   _testing.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _eventloop.cpython-313.pyc
+¦   ¦       ¦   ¦           _resources.cpython-313.pyc
+¦   ¦       ¦   ¦           _sockets.cpython-313.pyc
+¦   ¦       ¦   ¦           _streams.cpython-313.pyc
+¦   ¦       ¦   ¦           _subprocesses.cpython-313.pyc
+¦   ¦       ¦   ¦           _tasks.cpython-313.pyc
+¦   ¦       ¦   ¦           _testing.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---streams
+¦   ¦       ¦   ¦   ¦   buffered.py
+¦   ¦       ¦   ¦   ¦   file.py
+¦   ¦       ¦   ¦   ¦   memory.py
+¦   ¦       ¦   ¦   ¦   stapled.py
+¦   ¦       ¦   ¦   ¦   text.py
+¦   ¦       ¦   ¦   ¦   tls.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           memory.cpython-313.pyc
+¦   ¦       ¦   ¦           stapled.cpython-313.pyc
+¦   ¦       ¦   ¦           tls.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---_backends
+¦   ¦       ¦   ¦   ¦   _asyncio.py
+¦   ¦       ¦   ¦   ¦   _trio.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _asyncio.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---_core
+¦   ¦       ¦   ¦   ¦   _asyncio_selector_thread.py
+¦   ¦       ¦   ¦   ¦   _contextmanagers.py
+¦   ¦       ¦   ¦   ¦   _eventloop.py
+¦   ¦       ¦   ¦   ¦   _exceptions.py
+¦   ¦       ¦   ¦   ¦   _fileio.py
+¦   ¦       ¦   ¦   ¦   _resources.py
+¦   ¦       ¦   ¦   ¦   _signals.py
+¦   ¦       ¦   ¦   ¦   _sockets.py
+¦   ¦       ¦   ¦   ¦   _streams.py
+¦   ¦       ¦   ¦   ¦   _subprocesses.py
+¦   ¦       ¦   ¦   ¦   _synchronization.py
+¦   ¦       ¦   ¦   ¦   _tasks.py
+¦   ¦       ¦   ¦   ¦   _tempfile.py
+¦   ¦       ¦   ¦   ¦   _testing.py
+¦   ¦       ¦   ¦   ¦   _typedattr.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _contextmanagers.cpython-313.pyc
+¦   ¦       ¦   ¦           _eventloop.cpython-313.pyc
+¦   ¦       ¦   ¦           _exceptions.cpython-313.pyc
+¦   ¦       ¦   ¦           _fileio.cpython-313.pyc
+¦   ¦       ¦   ¦           _resources.cpython-313.pyc
+¦   ¦       ¦   ¦           _signals.cpython-313.pyc
+¦   ¦       ¦   ¦           _sockets.cpython-313.pyc
+¦   ¦       ¦   ¦           _streams.cpython-313.pyc
+¦   ¦       ¦   ¦           _subprocesses.cpython-313.pyc
+¦   ¦       ¦   ¦           _synchronization.cpython-313.pyc
+¦   ¦       ¦   ¦           _tasks.cpython-313.pyc
+¦   ¦       ¦   ¦           _tempfile.cpython-313.pyc
+¦   ¦       ¦   ¦           _testing.cpython-313.pyc
+¦   ¦       ¦   ¦           _typedattr.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           from_thread.cpython-313.pyc
+¦   ¦       ¦           lowlevel.cpython-313.pyc
+¦   ¦       ¦           to_thread.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---anyio-4.14.2.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   scm_file_list.json
+¦   ¦       ¦   ¦   scm_version.json
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---bcrypt
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   _bcrypt.pyd
+¦   ¦       ¦   ¦   _bcrypt.pyi
+¦   ¦       ¦   ¦   __about__.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           __about__.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---bcrypt-4.0.1.dist-info
+¦   ¦       ¦       INSTALLER
+¦   ¦       ¦       LICENSE
+¦   ¦       ¦       METADATA
+¦   ¦       ¦       RECORD
+¦   ¦       ¦       REQUESTED
+¦   ¦       ¦       top_level.txt
+¦   ¦       ¦       WHEEL
+¦   ¦       ¦       
+¦   ¦       +---cffi
+¦   ¦       ¦       api.py
+¦   ¦       ¦       backend_ctypes.py
+¦   ¦       ¦       cffi_opcode.py
+¦   ¦       ¦       commontypes.py
+¦   ¦       ¦       cparser.py
+¦   ¦       ¦       error.py
+¦   ¦       ¦       ffiplatform.py
+¦   ¦       ¦       gen_src.py
+¦   ¦       ¦       lock.py
+¦   ¦       ¦       model.py
+¦   ¦       ¦       parse_c_type.h
+¦   ¦       ¦       pkgconfig.py
+¦   ¦       ¦       recompiler.py
+¦   ¦       ¦       setuptools_ext.py
+¦   ¦       ¦       vengine_cpy.py
+¦   ¦       ¦       vengine_gen.py
+¦   ¦       ¦       verifier.py
+¦   ¦       ¦       _cffi_errors.h
+¦   ¦       ¦       _cffi_gen_src.py
+¦   ¦       ¦       _cffi_include.h
+¦   ¦       ¦       _embedding.h
+¦   ¦       ¦       _imp_emulation.py
+¦   ¦       ¦       _shimmed_dist_utils.py
+¦   ¦       ¦       __init__.py
+¦   ¦       ¦       
+¦   ¦       +---cffi-2.1.0.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---click
+¦   ¦       ¦   ¦   core.py
+¦   ¦       ¦   ¦   decorators.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   formatting.py
+¦   ¦       ¦   ¦   globals.py
+¦   ¦       ¦   ¦   parser.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   shell_completion.py
+¦   ¦       ¦   ¦   termui.py
+¦   ¦       ¦   ¦   testing.py
+¦   ¦       ¦   ¦   types.py
+¦   ¦       ¦   ¦   utils.py
+¦   ¦       ¦   ¦   _compat.py
+¦   ¦       ¦   ¦   _termui_impl.py
+¦   ¦       ¦   ¦   _textwrap.py
+¦   ¦       ¦   ¦   _utils.py
+¦   ¦       ¦   ¦   _winconsole.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           core.cpython-313.pyc
+¦   ¦       ¦           decorators.cpython-313.pyc
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           formatting.cpython-313.pyc
+¦   ¦       ¦           globals.cpython-313.pyc
+¦   ¦       ¦           parser.cpython-313.pyc
+¦   ¦       ¦           termui.cpython-313.pyc
+¦   ¦       ¦           types.cpython-313.pyc
+¦   ¦       ¦           utils.cpython-313.pyc
+¦   ¦       ¦           _compat.cpython-313.pyc
+¦   ¦       ¦           _utils.cpython-313.pyc
+¦   ¦       ¦           _winconsole.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---click-8.4.2.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---colorama
+¦   ¦       ¦   ¦   ansi.py
+¦   ¦       ¦   ¦   ansitowin32.py
+¦   ¦       ¦   ¦   initialise.py
+¦   ¦       ¦   ¦   win32.py
+¦   ¦       ¦   ¦   winterm.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---tests
+¦   ¦       ¦           ansitowin32_test.py
+¦   ¦       ¦           ansi_test.py
+¦   ¦       ¦           initialise_test.py
+¦   ¦       ¦           isatty_test.py
+¦   ¦       ¦           utils.py
+¦   ¦       ¦           winterm_test.py
+¦   ¦       ¦           __init__.py
+¦   ¦       ¦           
+¦   ¦       +---colorama-0.4.6.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---cryptography
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   fernet.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   utils.py
+¦   ¦       ¦   ¦   __about__.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---hazmat
+¦   ¦       ¦   ¦   ¦   _oid.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---asn1
+¦   ¦       ¦   ¦   ¦       asn1.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---backends
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---openssl
+¦   ¦       ¦   ¦   ¦   ¦   ¦   backend.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦   ¦           backend.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---bindings
+¦   ¦       ¦   ¦   ¦   ¦   _rust.pyd
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---openssl
+¦   ¦       ¦   ¦   ¦   ¦   ¦   binding.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   _conditional.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦   ¦           binding.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           _conditional.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---_rust
+¦   ¦       ¦   ¦   ¦   ¦   ¦   asn1.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   declarative_asn1.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   exceptions.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   ocsp.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   pkcs12.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   pkcs7.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   test_support.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   x509.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   _openssl.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.pyi
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---openssl
+¦   ¦       ¦   ¦   ¦   ¦           aead.pyi
+¦   ¦       ¦   ¦   ¦   ¦           ciphers.pyi
+¦   ¦       ¦   ¦   ¦   ¦           cmac.pyi
+¦   ¦       ¦   ¦   ¦   ¦           dh.pyi
+¦   ¦       ¦   ¦   ¦   ¦           dsa.pyi
+¦   ¦       ¦   ¦   ¦   ¦           ec.pyi
+¦   ¦       ¦   ¦   ¦   ¦           ed25519.pyi
+¦   ¦       ¦   ¦   ¦   ¦           ed448.pyi
+¦   ¦       ¦   ¦   ¦   ¦           hashes.pyi
+¦   ¦       ¦   ¦   ¦   ¦           hmac.pyi
+¦   ¦       ¦   ¦   ¦   ¦           hpke.pyi
+¦   ¦       ¦   ¦   ¦   ¦           kdf.pyi
+¦   ¦       ¦   ¦   ¦   ¦           keys.pyi
+¦   ¦       ¦   ¦   ¦   ¦           mldsa.pyi
+¦   ¦       ¦   ¦   ¦   ¦           mlkem.pyi
+¦   ¦       ¦   ¦   ¦   ¦           poly1305.pyi
+¦   ¦       ¦   ¦   ¦   ¦           rsa.pyi
+¦   ¦       ¦   ¦   ¦   ¦           x25519.pyi
+¦   ¦       ¦   ¦   ¦   ¦           x448.pyi
+¦   ¦       ¦   ¦   ¦   ¦           __init__.pyi
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---decrepit
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---ciphers
+¦   ¦       ¦   ¦   ¦   ¦   ¦   algorithms.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   modes.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦   ¦           algorithms.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           modes.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---primitives
+¦   ¦       ¦   ¦   ¦   ¦   cmac.py
+¦   ¦       ¦   ¦   ¦   ¦   constant_time.py
+¦   ¦       ¦   ¦   ¦   ¦   hashes.py
+¦   ¦       ¦   ¦   ¦   ¦   hmac.py
+¦   ¦       ¦   ¦   ¦   ¦   hpke.py
+¦   ¦       ¦   ¦   ¦   ¦   keywrap.py
+¦   ¦       ¦   ¦   ¦   ¦   padding.py
+¦   ¦       ¦   ¦   ¦   ¦   poly1305.py
+¦   ¦       ¦   ¦   ¦   ¦   _asymmetric.py
+¦   ¦       ¦   ¦   ¦   ¦   _cipheralgorithm.py
+¦   ¦       ¦   ¦   ¦   ¦   _modes.py
+¦   ¦       ¦   ¦   ¦   ¦   _serialization.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---asymmetric
+¦   ¦       ¦   ¦   ¦   ¦   ¦   dh.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   dsa.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   ec.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   ed25519.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   ed448.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   mldsa.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   mlkem.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   padding.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   rsa.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   types.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   x25519.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   x448.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦   ¦           dh.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           dsa.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           ec.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           ed25519.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           ed448.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           mldsa.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           mlkem.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           padding.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           rsa.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           types.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           x25519.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           x448.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---ciphers
+¦   ¦       ¦   ¦   ¦   ¦   ¦   aead.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   algorithms.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   modes.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦   ¦           aead.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           algorithms.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           modes.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---kdf
+¦   ¦       ¦   ¦   ¦   ¦       argon2.py
+¦   ¦       ¦   ¦   ¦   ¦       concatkdf.py
+¦   ¦       ¦   ¦   ¦   ¦       hkdf.py
+¦   ¦       ¦   ¦   ¦   ¦       kbkdf.py
+¦   ¦       ¦   ¦   ¦   ¦       pbkdf2.py
+¦   ¦       ¦   ¦   ¦   ¦       scrypt.py
+¦   ¦       ¦   ¦   ¦   ¦       x963kdf.py
+¦   ¦       ¦   ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦   ¦       
+¦   ¦       ¦   ¦   ¦   +---serialization
+¦   ¦       ¦   ¦   ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   pkcs12.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   pkcs7.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   ssh.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           ssh.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦   ¦           
+¦   ¦       ¦   ¦   ¦   +---twofactor
+¦   ¦       ¦   ¦   ¦   ¦       hotp.py
+¦   ¦       ¦   ¦   ¦   ¦       totp.py
+¦   ¦       ¦   ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦   ¦       
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           constant_time.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           hashes.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           hmac.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           keywrap.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           padding.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           _asymmetric.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           _cipheralgorithm.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           _modes.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           _serialization.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _oid.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---x509
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   certificate_transparency.py
+¦   ¦       ¦   ¦   ¦   extensions.py
+¦   ¦       ¦   ¦   ¦   general_name.py
+¦   ¦       ¦   ¦   ¦   name.py
+¦   ¦       ¦   ¦   ¦   ocsp.py
+¦   ¦       ¦   ¦   ¦   oid.py
+¦   ¦       ¦   ¦   ¦   verification.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           certificate_transparency.cpython-313.pyc
+¦   ¦       ¦   ¦           extensions.cpython-313.pyc
+¦   ¦       ¦   ¦           general_name.cpython-313.pyc
+¦   ¦       ¦   ¦           name.cpython-313.pyc
+¦   ¦       ¦   ¦           oid.cpython-313.pyc
+¦   ¦       ¦   ¦           verification.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           utils.cpython-313.pyc
+¦   ¦       ¦           __about__.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---cryptography-49.0.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦   ¦       LICENSE
+¦   ¦       ¦   ¦       LICENSE.APACHE
+¦   ¦       ¦   ¦       LICENSE.BSD
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---sboms
+¦   ¦       ¦           cryptography-rust.cyclonedx.json
+¦   ¦       ¦           sbom.json
+¦   ¦       ¦           
+¦   ¦       +---dns
+¦   ¦       ¦   ¦   asyncbackend.py
+¦   ¦       ¦   ¦   asyncquery.py
+¦   ¦       ¦   ¦   asyncresolver.py
+¦   ¦       ¦   ¦   btree.py
+¦   ¦       ¦   ¦   btreezone.py
+¦   ¦       ¦   ¦   dnssec.py
+¦   ¦       ¦   ¦   dnssectypes.py
+¦   ¦       ¦   ¦   e164.py
+¦   ¦       ¦   ¦   edns.py
+¦   ¦       ¦   ¦   entropy.py
+¦   ¦       ¦   ¦   enum.py
+¦   ¦       ¦   ¦   exception.py
+¦   ¦       ¦   ¦   flags.py
+¦   ¦       ¦   ¦   grange.py
+¦   ¦       ¦   ¦   immutable.py
+¦   ¦       ¦   ¦   inet.py
+¦   ¦       ¦   ¦   ipv4.py
+¦   ¦       ¦   ¦   ipv6.py
+¦   ¦       ¦   ¦   message.py
+¦   ¦       ¦   ¦   name.py
+¦   ¦       ¦   ¦   namedict.py
+¦   ¦       ¦   ¦   nameserver.py
+¦   ¦       ¦   ¦   node.py
+¦   ¦       ¦   ¦   opcode.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   query.py
+¦   ¦       ¦   ¦   rcode.py
+¦   ¦       ¦   ¦   rdata.py
+¦   ¦       ¦   ¦   rdataclass.py
+¦   ¦       ¦   ¦   rdataset.py
+¦   ¦       ¦   ¦   rdatatype.py
+¦   ¦       ¦   ¦   renderer.py
+¦   ¦       ¦   ¦   resolver.py
+¦   ¦       ¦   ¦   reversename.py
+¦   ¦       ¦   ¦   rrset.py
+¦   ¦       ¦   ¦   serial.py
+¦   ¦       ¦   ¦   set.py
+¦   ¦       ¦   ¦   tokenizer.py
+¦   ¦       ¦   ¦   transaction.py
+¦   ¦       ¦   ¦   tsig.py
+¦   ¦       ¦   ¦   tsigkeyring.py
+¦   ¦       ¦   ¦   ttl.py
+¦   ¦       ¦   ¦   update.py
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   versioned.py
+¦   ¦       ¦   ¦   win32util.py
+¦   ¦       ¦   ¦   wire.py
+¦   ¦       ¦   ¦   xfr.py
+¦   ¦       ¦   ¦   zone.py
+¦   ¦       ¦   ¦   zonefile.py
+¦   ¦       ¦   ¦   zonetypes.py
+¦   ¦       ¦   ¦   _asyncbackend.py
+¦   ¦       ¦   ¦   _asyncio_backend.py
+¦   ¦       ¦   ¦   _ddr.py
+¦   ¦       ¦   ¦   _features.py
+¦   ¦       ¦   ¦   _immutable_ctx.py
+¦   ¦       ¦   ¦   _no_ssl.py
+¦   ¦       ¦   ¦   _tls_util.py
+¦   ¦       ¦   ¦   _trio_backend.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---dnssecalgs
+¦   ¦       ¦   ¦       base.py
+¦   ¦       ¦   ¦       cryptography.py
+¦   ¦       ¦   ¦       dsa.py
+¦   ¦       ¦   ¦       ecdsa.py
+¦   ¦       ¦   ¦       eddsa.py
+¦   ¦       ¦   ¦       rsa.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---quic
+¦   ¦       ¦   ¦       _asyncio.py
+¦   ¦       ¦   ¦       _common.py
+¦   ¦       ¦   ¦       _sync.py
+¦   ¦       ¦   ¦       _trio.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---rdtypes
+¦   ¦       ¦       ¦   dnskeybase.py
+¦   ¦       ¦       ¦   dsbase.py
+¦   ¦       ¦       ¦   euibase.py
+¦   ¦       ¦       ¦   mxbase.py
+¦   ¦       ¦       ¦   nsbase.py
+¦   ¦       ¦       ¦   svcbbase.py
+¦   ¦       ¦       ¦   tlsabase.py
+¦   ¦       ¦       ¦   txtbase.py
+¦   ¦       ¦       ¦   util.py
+¦   ¦       ¦       ¦   __init__.py
+¦   ¦       ¦       ¦   
+¦   ¦       ¦       +---ANY
+¦   ¦       ¦       ¦       AFSDB.py
+¦   ¦       ¦       ¦       AMTRELAY.py
+¦   ¦       ¦       ¦       AVC.py
+¦   ¦       ¦       ¦       CAA.py
+¦   ¦       ¦       ¦       CDNSKEY.py
+¦   ¦       ¦       ¦       CDS.py
+¦   ¦       ¦       ¦       CERT.py
+¦   ¦       ¦       ¦       CNAME.py
+¦   ¦       ¦       ¦       CSYNC.py
+¦   ¦       ¦       ¦       DLV.py
+¦   ¦       ¦       ¦       DNAME.py
+¦   ¦       ¦       ¦       DNSKEY.py
+¦   ¦       ¦       ¦       DS.py
+¦   ¦       ¦       ¦       DSYNC.py
+¦   ¦       ¦       ¦       EUI48.py
+¦   ¦       ¦       ¦       EUI64.py
+¦   ¦       ¦       ¦       GPOS.py
+¦   ¦       ¦       ¦       HINFO.py
+¦   ¦       ¦       ¦       HIP.py
+¦   ¦       ¦       ¦       ISDN.py
+¦   ¦       ¦       ¦       L32.py
+¦   ¦       ¦       ¦       L64.py
+¦   ¦       ¦       ¦       LOC.py
+¦   ¦       ¦       ¦       LP.py
+¦   ¦       ¦       ¦       MX.py
+¦   ¦       ¦       ¦       NID.py
+¦   ¦       ¦       ¦       NINFO.py
+¦   ¦       ¦       ¦       NS.py
+¦   ¦       ¦       ¦       NSEC.py
+¦   ¦       ¦       ¦       NSEC3.py
+¦   ¦       ¦       ¦       NSEC3PARAM.py
+¦   ¦       ¦       ¦       OPENPGPKEY.py
+¦   ¦       ¦       ¦       OPT.py
+¦   ¦       ¦       ¦       PTR.py
+¦   ¦       ¦       ¦       RESINFO.py
+¦   ¦       ¦       ¦       RP.py
+¦   ¦       ¦       ¦       RRSIG.py
+¦   ¦       ¦       ¦       RT.py
+¦   ¦       ¦       ¦       SMIMEA.py
+¦   ¦       ¦       ¦       SOA.py
+¦   ¦       ¦       ¦       SPF.py
+¦   ¦       ¦       ¦       SSHFP.py
+¦   ¦       ¦       ¦       TKEY.py
+¦   ¦       ¦       ¦       TLSA.py
+¦   ¦       ¦       ¦       TSIG.py
+¦   ¦       ¦       ¦       TXT.py
+¦   ¦       ¦       ¦       URI.py
+¦   ¦       ¦       ¦       WALLET.py
+¦   ¦       ¦       ¦       X25.py
+¦   ¦       ¦       ¦       ZONEMD.py
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---CH
+¦   ¦       ¦       ¦       A.py
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---IN
+¦   ¦       ¦               A.py
+¦   ¦       ¦               AAAA.py
+¦   ¦       ¦               APL.py
+¦   ¦       ¦               DHCID.py
+¦   ¦       ¦               HTTPS.py
+¦   ¦       ¦               IPSECKEY.py
+¦   ¦       ¦               KX.py
+¦   ¦       ¦               NAPTR.py
+¦   ¦       ¦               NSAP.py
+¦   ¦       ¦               NSAP_PTR.py
+¦   ¦       ¦               PX.py
+¦   ¦       ¦               SRV.py
+¦   ¦       ¦               SVCB.py
+¦   ¦       ¦               WKS.py
+¦   ¦       ¦               __init__.py
+¦   ¦       ¦               
+¦   ¦       +---dnspython-2.8.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---dotenv
+¦   ¦       ¦   ¦   cli.py
+¦   ¦       ¦   ¦   ipython.py
+¦   ¦       ¦   ¦   main.py
+¦   ¦       ¦   ¦   parser.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   variables.py
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   __main__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           main.cpython-313.pyc
+¦   ¦       ¦           parser.cpython-313.pyc
+¦   ¦       ¦           variables.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---ecdsa
+¦   ¦       ¦       curves.py
+¦   ¦       ¦       der.py
+¦   ¦       ¦       ecdh.py
+¦   ¦       ¦       ecdsa.py
+¦   ¦       ¦       eddsa.py
+¦   ¦       ¦       ellipticcurve.py
+¦   ¦       ¦       errors.py
+¦   ¦       ¦       keys.py
+¦   ¦       ¦       numbertheory.py
+¦   ¦       ¦       rfc6979.py
+¦   ¦       ¦       ssh.py
+¦   ¦       ¦       test_curves.py
+¦   ¦       ¦       test_der.py
+¦   ¦       ¦       test_ecdh.py
+¦   ¦       ¦       test_ecdsa.py
+¦   ¦       ¦       test_eddsa.py
+¦   ¦       ¦       test_ellipticcurve.py
+¦   ¦       ¦       test_jacobi.py
+¦   ¦       ¦       test_keys.py
+¦   ¦       ¦       test_malformed_sigs.py
+¦   ¦       ¦       test_numbertheory.py
+¦   ¦       ¦       test_pyecdsa.py
+¦   ¦       ¦       test_rw_lock.py
+¦   ¦       ¦       test_sha3.py
+¦   ¦       ¦       util.py
+¦   ¦       ¦       _compat.py
+¦   ¦       ¦       _rwlock.py
+¦   ¦       ¦       _sha3.py
+¦   ¦       ¦       _version.py
+¦   ¦       ¦       __init__.py
+¦   ¦       ¦       
+¦   ¦       +---ecdsa-0.19.2.dist-info
+¦   ¦       ¦       INSTALLER
+¦   ¦       ¦       LICENSE
+¦   ¦       ¦       METADATA
+¦   ¦       ¦       RECORD
+¦   ¦       ¦       REQUESTED
+¦   ¦       ¦       top_level.txt
+¦   ¦       ¦       WHEEL
+¦   ¦       ¦       
+¦   ¦       +---email_validator
+¦   ¦       ¦   ¦   deliverability.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   rfc_constants.py
+¦   ¦       ¦   ¦   syntax.py
+¦   ¦       ¦   ¦   types.py
+¦   ¦       ¦   ¦   validate_email.py
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   __main__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           rfc_constants.cpython-313.pyc
+¦   ¦       ¦           syntax.cpython-313.pyc
+¦   ¦       ¦           types.cpython-313.pyc
+¦   ¦       ¦           validate_email.cpython-313.pyc
+¦   ¦       ¦           version.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---email_validator-2.3.0.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---fastapi
+¦   ¦       ¦   ¦   applications.py
+¦   ¦       ¦   ¦   background.py
+¦   ¦       ¦   ¦   cli.py
+¦   ¦       ¦   ¦   concurrency.py
+¦   ¦       ¦   ¦   datastructures.py
+¦   ¦       ¦   ¦   encoders.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   exception_handlers.py
+¦   ¦       ¦   ¦   logger.py
+¦   ¦       ¦   ¦   params.py
+¦   ¦       ¦   ¦   param_functions.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   requests.py
+¦   ¦       ¦   ¦   responses.py
+¦   ¦       ¦   ¦   routing.py
+¦   ¦       ¦   ¦   sse.py
+¦   ¦       ¦   ¦   staticfiles.py
+¦   ¦       ¦   ¦   templating.py
+¦   ¦       ¦   ¦   testclient.py
+¦   ¦       ¦   ¦   types.py
+¦   ¦       ¦   ¦   utils.py
+¦   ¦       ¦   ¦   websockets.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   __main__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---.agents
+¦   ¦       ¦   ¦   +---skills
+¦   ¦       ¦   ¦       +---fastapi
+¦   ¦       ¦   ¦           ¦   SKILL.md
+¦   ¦       ¦   ¦           ¦   
+¦   ¦       ¦   ¦           +---references
+¦   ¦       ¦   ¦                   dependencies.md
+¦   ¦       ¦   ¦                   other-tools.md
+¦   ¦       ¦   ¦                   path-operations.md
+¦   ¦       ¦   ¦                   pydantic.md
+¦   ¦       ¦   ¦                   responses.md
+¦   ¦       ¦   ¦                   streaming.md
+¦   ¦       ¦   ¦                   
+¦   ¦       ¦   +---dependencies
+¦   ¦       ¦   ¦   ¦   models.py
+¦   ¦       ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           models.cpython-313.pyc
+¦   ¦       ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---middleware
+¦   ¦       ¦   ¦   ¦   asyncexitstack.py
+¦   ¦       ¦   ¦   ¦   cors.py
+¦   ¦       ¦   ¦   ¦   gzip.py
+¦   ¦       ¦   ¦   ¦   httpsredirect.py
+¦   ¦       ¦   ¦   ¦   trustedhost.py
+¦   ¦       ¦   ¦   ¦   wsgi.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           asyncexitstack.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---openapi
+¦   ¦       ¦   ¦   ¦   constants.py
+¦   ¦       ¦   ¦   ¦   docs.py
+¦   ¦       ¦   ¦   ¦   models.py
+¦   ¦       ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           constants.cpython-313.pyc
+¦   ¦       ¦   ¦           docs.cpython-313.pyc
+¦   ¦       ¦   ¦           models.cpython-313.pyc
+¦   ¦       ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---security
+¦   ¦       ¦   ¦   ¦   api_key.py
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   http.py
+¦   ¦       ¦   ¦   ¦   oauth2.py
+¦   ¦       ¦   ¦   ¦   open_id_connect_url.py
+¦   ¦       ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           api_key.cpython-313.pyc
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           http.cpython-313.pyc
+¦   ¦       ¦   ¦           oauth2.cpython-313.pyc
+¦   ¦       ¦   ¦           open_id_connect_url.cpython-313.pyc
+¦   ¦       ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---_compat
+¦   ¦       ¦   ¦   ¦   shared.py
+¦   ¦       ¦   ¦   ¦   v2.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           shared.cpython-313.pyc
+¦   ¦       ¦   ¦           v2.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           applications.cpython-313.pyc
+¦   ¦       ¦           background.cpython-313.pyc
+¦   ¦       ¦           concurrency.cpython-313.pyc
+¦   ¦       ¦           datastructures.cpython-313.pyc
+¦   ¦       ¦           encoders.cpython-313.pyc
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           exception_handlers.cpython-313.pyc
+¦   ¦       ¦           logger.cpython-313.pyc
+¦   ¦       ¦           params.cpython-313.pyc
+¦   ¦       ¦           param_functions.cpython-313.pyc
+¦   ¦       ¦           requests.cpython-313.pyc
+¦   ¦       ¦           responses.cpython-313.pyc
+¦   ¦       ¦           routing.cpython-313.pyc
+¦   ¦       ¦           sse.cpython-313.pyc
+¦   ¦       ¦           types.cpython-313.pyc
+¦   ¦       ¦           utils.cpython-313.pyc
+¦   ¦       ¦           websockets.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---fastapi-0.139.2.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---greenlet
+¦   ¦       ¦   ¦   CObjects.cpp
+¦   ¦       ¦   ¦   greenlet.cpp
+¦   ¦       ¦   ¦   greenlet.h
+¦   ¦       ¦   ¦   greenlet_allocator.hpp
+¦   ¦       ¦   ¦   greenlet_compiler_compat.hpp
+¦   ¦       ¦   ¦   greenlet_cpython_compat.hpp
+¦   ¦       ¦   ¦   greenlet_exceptions.hpp
+¦   ¦       ¦   ¦   greenlet_internal.hpp
+¦   ¦       ¦   ¦   greenlet_msvc_compat.hpp
+¦   ¦       ¦   ¦   greenlet_refs.hpp
+¦   ¦       ¦   ¦   greenlet_slp_switch.hpp
+¦   ¦       ¦   ¦   greenlet_thread_support.hpp
+¦   ¦       ¦   ¦   PyGreenlet.cpp
+¦   ¦       ¦   ¦   PyGreenlet.hpp
+¦   ¦       ¦   ¦   PyGreenletUnswitchable.cpp
+¦   ¦       ¦   ¦   PyModule.cpp
+¦   ¦       ¦   ¦   slp_platformselect.h
+¦   ¦       ¦   ¦   TBrokenGreenlet.cpp
+¦   ¦       ¦   ¦   TExceptionState.cpp
+¦   ¦       ¦   ¦   TGreenlet.cpp
+¦   ¦       ¦   ¦   TGreenlet.hpp
+¦   ¦       ¦   ¦   TGreenletGlobals.cpp
+¦   ¦       ¦   ¦   TMainGreenlet.cpp
+¦   ¦       ¦   ¦   TPythonState.cpp
+¦   ¦       ¦   ¦   TStackState.cpp
+¦   ¦       ¦   ¦   TThreadState.hpp
+¦   ¦       ¦   ¦   TThreadStateCreator.hpp
+¦   ¦       ¦   ¦   TThreadStateDestroy.cpp
+¦   ¦       ¦   ¦   TUserGreenlet.cpp
+¦   ¦       ¦   ¦   _greenlet.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---platform
+¦   ¦       ¦   ¦       setup_switch_x64_masm.cmd
+¦   ¦       ¦   ¦       switch_aarch64_gcc.h
+¦   ¦       ¦   ¦       switch_alpha_unix.h
+¦   ¦       ¦   ¦       switch_amd64_unix.h
+¦   ¦       ¦   ¦       switch_arm32_gcc.h
+¦   ¦       ¦   ¦       switch_arm32_ios.h
+¦   ¦       ¦   ¦       switch_arm64_masm.asm
+¦   ¦       ¦   ¦       switch_arm64_masm.obj
+¦   ¦       ¦   ¦       switch_arm64_msvc.h
+¦   ¦       ¦   ¦       switch_csky_gcc.h
+¦   ¦       ¦   ¦       switch_loongarch64_linux.h
+¦   ¦       ¦   ¦       switch_m68k_gcc.h
+¦   ¦       ¦   ¦       switch_mips_unix.h
+¦   ¦       ¦   ¦       switch_ppc64_aix.h
+¦   ¦       ¦   ¦       switch_ppc64_linux.h
+¦   ¦       ¦   ¦       switch_ppc_aix.h
+¦   ¦       ¦   ¦       switch_ppc_linux.h
+¦   ¦       ¦   ¦       switch_ppc_macosx.h
+¦   ¦       ¦   ¦       switch_ppc_unix.h
+¦   ¦       ¦   ¦       switch_riscv_unix.h
+¦   ¦       ¦   ¦       switch_s390_unix.h
+¦   ¦       ¦   ¦       switch_sh_gcc.h
+¦   ¦       ¦   ¦       switch_sparc_sun_gcc.h
+¦   ¦       ¦   ¦       switch_x32_unix.h
+¦   ¦       ¦   ¦       switch_x64_masm.asm
+¦   ¦       ¦   ¦       switch_x64_masm.obj
+¦   ¦       ¦   ¦       switch_x64_msvc.h
+¦   ¦       ¦   ¦       switch_x86_msvc.h
+¦   ¦       ¦   ¦       switch_x86_unix.h
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---tests
+¦   ¦       ¦   ¦       fail_clearing_run_switches.py
+¦   ¦       ¦   ¦       fail_cpp_exception.py
+¦   ¦       ¦   ¦       fail_initialstub_already_started.py
+¦   ¦       ¦   ¦       fail_slp_switch.py
+¦   ¦       ¦   ¦       fail_switch_three_greenlets.py
+¦   ¦       ¦   ¦       fail_switch_three_greenlets2.py
+¦   ¦       ¦   ¦       fail_switch_two_greenlets.py
+¦   ¦       ¦   ¦       leakcheck.py
+¦   ¦       ¦   ¦       test_contextvars.py
+¦   ¦       ¦   ¦       test_cpp.py
+¦   ¦       ¦   ¦       test_extension_interface.py
+¦   ¦       ¦   ¦       test_gc.py
+¦   ¦       ¦   ¦       test_generator.py
+¦   ¦       ¦   ¦       test_generator_nested.py
+¦   ¦       ¦   ¦       test_greenlet.py
+¦   ¦       ¦   ¦       test_greenlet_trash.py
+¦   ¦       ¦   ¦       test_interpreter_shutdown.py
+¦   ¦       ¦   ¦       test_leaks.py
+¦   ¦       ¦   ¦       test_stack_saved.py
+¦   ¦       ¦   ¦       test_throw.py
+¦   ¦       ¦   ¦       test_tracing.py
+¦   ¦       ¦   ¦       test_version.py
+¦   ¦       ¦   ¦       test_weakref.py
+¦   ¦       ¦   ¦       _test_extension.c
+¦   ¦       ¦   ¦       _test_extension.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦       _test_extension_cpp.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦       _test_extension_cpp.cpp
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---greenlet-3.5.3.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           LICENSE.PSF
+¦   ¦       ¦           
+¦   ¦       +---h11
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   _abnf.py
+¦   ¦       ¦   ¦   _connection.py
+¦   ¦       ¦   ¦   _events.py
+¦   ¦       ¦   ¦   _headers.py
+¦   ¦       ¦   ¦   _readers.py
+¦   ¦       ¦   ¦   _receivebuffer.py
+¦   ¦       ¦   ¦   _state.py
+¦   ¦       ¦   ¦   _util.py
+¦   ¦       ¦   ¦   _version.py
+¦   ¦       ¦   ¦   _writers.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           _abnf.cpython-313.pyc
+¦   ¦       ¦           _connection.cpython-313.pyc
+¦   ¦       ¦           _events.cpython-313.pyc
+¦   ¦       ¦           _headers.cpython-313.pyc
+¦   ¦       ¦           _readers.cpython-313.pyc
+¦   ¦       ¦           _receivebuffer.cpython-313.pyc
+¦   ¦       ¦           _state.cpython-313.pyc
+¦   ¦       ¦           _util.cpython-313.pyc
+¦   ¦       ¦           _version.cpython-313.pyc
+¦   ¦       ¦           _writers.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---h11-0.16.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---idna
+¦   ¦       ¦   ¦   cli.py
+¦   ¦       ¦   ¦   codec.py
+¦   ¦       ¦   ¦   compat.py
+¦   ¦       ¦   ¦   core.py
+¦   ¦       ¦   ¦   idnadata.py
+¦   ¦       ¦   ¦   intranges.py
+¦   ¦       ¦   ¦   package_data.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   uts46data.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   __main__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           core.cpython-313.pyc
+¦   ¦       ¦           idnadata.cpython-313.pyc
+¦   ¦       ¦           intranges.cpython-313.pyc
+¦   ¦       ¦           package_data.cpython-313.pyc
+¦   ¦       ¦           uts46data.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---idna-3.18.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.md
+¦   ¦       ¦           
+¦   ¦       +---jose
+¦   ¦       ¦   ¦   constants.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   jwe.py
+¦   ¦       ¦   ¦   jwk.py
+¦   ¦       ¦   ¦   jws.py
+¦   ¦       ¦   ¦   jwt.py
+¦   ¦       ¦   ¦   utils.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---backends
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   cryptography_backend.py
+¦   ¦       ¦   ¦   ¦   ecdsa_backend.py
+¦   ¦       ¦   ¦   ¦   native.py
+¦   ¦       ¦   ¦   ¦   rsa_backend.py
+¦   ¦       ¦   ¦   ¦   _asn1.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           cryptography_backend.cpython-313.pyc
+¦   ¦       ¦   ¦           native.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           constants.cpython-313.pyc
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           jwk.cpython-313.pyc
+¦   ¦       ¦           jws.cpython-313.pyc
+¦   ¦       ¦           jwt.cpython-313.pyc
+¦   ¦       ¦           utils.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---mako
+¦   ¦       ¦   ¦   ast.py
+¦   ¦       ¦   ¦   cache.py
+¦   ¦       ¦   ¦   cmd.py
+¦   ¦       ¦   ¦   codegen.py
+¦   ¦       ¦   ¦   compat.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   filters.py
+¦   ¦       ¦   ¦   lexer.py
+¦   ¦       ¦   ¦   lookup.py
+¦   ¦       ¦   ¦   parsetree.py
+¦   ¦       ¦   ¦   pygen.py
+¦   ¦       ¦   ¦   pyparser.py
+¦   ¦       ¦   ¦   runtime.py
+¦   ¦       ¦   ¦   template.py
+¦   ¦       ¦   ¦   util.py
+¦   ¦       ¦   ¦   _ast_util.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---ext
+¦   ¦       ¦   ¦   ¦   autohandler.py
+¦   ¦       ¦   ¦   ¦   babelplugin.py
+¦   ¦       ¦   ¦   ¦   beaker_cache.py
+¦   ¦       ¦   ¦   ¦   extract.py
+¦   ¦       ¦   ¦   ¦   linguaplugin.py
+¦   ¦       ¦   ¦   ¦   preprocessors.py
+¦   ¦       ¦   ¦   ¦   pygmentplugin.py
+¦   ¦       ¦   ¦   ¦   turbogears.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           pygmentplugin.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---testing
+¦   ¦       ¦   ¦       assertions.py
+¦   ¦       ¦   ¦       config.py
+¦   ¦       ¦   ¦       exclusions.py
+¦   ¦       ¦   ¦       fixtures.py
+¦   ¦       ¦   ¦       helpers.py
+¦   ¦       ¦   ¦       _config.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           ast.cpython-313.pyc
+¦   ¦       ¦           cache.cpython-313.pyc
+¦   ¦       ¦           codegen.cpython-313.pyc
+¦   ¦       ¦           compat.cpython-313.pyc
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           filters.cpython-313.pyc
+¦   ¦       ¦           lexer.cpython-313.pyc
+¦   ¦       ¦           parsetree.cpython-313.pyc
+¦   ¦       ¦           pygen.cpython-313.pyc
+¦   ¦       ¦           pyparser.cpython-313.pyc
+¦   ¦       ¦           runtime.cpython-313.pyc
+¦   ¦       ¦           template.cpython-313.pyc
+¦   ¦       ¦           util.cpython-313.pyc
+¦   ¦       ¦           _ast_util.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---mako-1.3.12.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---markupsafe
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   _native.py
+¦   ¦       ¦   ¦   _speedups.c
+¦   ¦       ¦   ¦   _speedups.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   _speedups.pyi
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---markupsafe-3.0.3.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---multipart
+¦   ¦       ¦       decoders.py
+¦   ¦       ¦       exceptions.py
+¦   ¦       ¦       multipart.py
+¦   ¦       ¦       __init__.py
+¦   ¦       ¦       
+¦   ¦       +---passlib
+¦   ¦       ¦   ¦   apache.py
+¦   ¦       ¦   ¦   apps.py
+¦   ¦       ¦   ¦   context.py
+¦   ¦       ¦   ¦   exc.py
+¦   ¦       ¦   ¦   hash.py
+¦   ¦       ¦   ¦   hosts.py
+¦   ¦       ¦   ¦   ifc.py
+¦   ¦       ¦   ¦   pwd.py
+¦   ¦       ¦   ¦   registry.py
+¦   ¦       ¦   ¦   totp.py
+¦   ¦       ¦   ¦   win32.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---crypto
+¦   ¦       ¦   ¦   ¦   des.py
+¦   ¦       ¦   ¦   ¦   digest.py
+¦   ¦       ¦   ¦   ¦   _md4.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---scrypt
+¦   ¦       ¦   ¦   ¦       _builtin.py
+¦   ¦       ¦   ¦   ¦       _gen_files.py
+¦   ¦       ¦   ¦   ¦       _salsa.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---_blowfish
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       unrolled.py
+¦   ¦       ¦   ¦   ¦       _gen_files.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           digest.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---ext
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---django
+¦   ¦       ¦   ¦           models.py
+¦   ¦       ¦   ¦           utils.py
+¦   ¦       ¦   ¦           __init__.py
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---handlers
+¦   ¦       ¦   ¦   ¦   argon2.py
+¦   ¦       ¦   ¦   ¦   bcrypt.py
+¦   ¦       ¦   ¦   ¦   cisco.py
+¦   ¦       ¦   ¦   ¦   des_crypt.py
+¦   ¦       ¦   ¦   ¦   digests.py
+¦   ¦       ¦   ¦   ¦   django.py
+¦   ¦       ¦   ¦   ¦   fshp.py
+¦   ¦       ¦   ¦   ¦   ldap_digests.py
+¦   ¦       ¦   ¦   ¦   md5_crypt.py
+¦   ¦       ¦   ¦   ¦   misc.py
+¦   ¦       ¦   ¦   ¦   mssql.py
+¦   ¦       ¦   ¦   ¦   mysql.py
+¦   ¦       ¦   ¦   ¦   oracle.py
+¦   ¦       ¦   ¦   ¦   pbkdf2.py
+¦   ¦       ¦   ¦   ¦   phpass.py
+¦   ¦       ¦   ¦   ¦   postgres.py
+¦   ¦       ¦   ¦   ¦   roundup.py
+¦   ¦       ¦   ¦   ¦   scram.py
+¦   ¦       ¦   ¦   ¦   scrypt.py
+¦   ¦       ¦   ¦   ¦   sha1_crypt.py
+¦   ¦       ¦   ¦   ¦   sha2_crypt.py
+¦   ¦       ¦   ¦   ¦   sun_md5_crypt.py
+¦   ¦       ¦   ¦   ¦   windows.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           bcrypt.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---tests
+¦   ¦       ¦   ¦       backports.py
+¦   ¦       ¦   ¦       sample1.cfg
+¦   ¦       ¦   ¦       sample1b.cfg
+¦   ¦       ¦   ¦       sample1c.cfg
+¦   ¦       ¦   ¦       sample_config_1s.cfg
+¦   ¦       ¦   ¦       test_apache.py
+¦   ¦       ¦   ¦       test_apps.py
+¦   ¦       ¦   ¦       test_context.py
+¦   ¦       ¦   ¦       test_context_deprecated.py
+¦   ¦       ¦   ¦       test_crypto_builtin_md4.py
+¦   ¦       ¦   ¦       test_crypto_des.py
+¦   ¦       ¦   ¦       test_crypto_digest.py
+¦   ¦       ¦   ¦       test_crypto_scrypt.py
+¦   ¦       ¦   ¦       test_ext_django.py
+¦   ¦       ¦   ¦       test_ext_django_source.py
+¦   ¦       ¦   ¦       test_handlers.py
+¦   ¦       ¦   ¦       test_handlers_argon2.py
+¦   ¦       ¦   ¦       test_handlers_bcrypt.py
+¦   ¦       ¦   ¦       test_handlers_cisco.py
+¦   ¦       ¦   ¦       test_handlers_django.py
+¦   ¦       ¦   ¦       test_handlers_pbkdf2.py
+¦   ¦       ¦   ¦       test_handlers_scrypt.py
+¦   ¦       ¦   ¦       test_hosts.py
+¦   ¦       ¦   ¦       test_pwd.py
+¦   ¦       ¦   ¦       test_registry.py
+¦   ¦       ¦   ¦       test_totp.py
+¦   ¦       ¦   ¦       test_utils.py
+¦   ¦       ¦   ¦       test_utils_handlers.py
+¦   ¦       ¦   ¦       test_utils_md4.py
+¦   ¦       ¦   ¦       test_utils_pbkdf2.py
+¦   ¦       ¦   ¦       test_win32.py
+¦   ¦       ¦   ¦       tox_support.py
+¦   ¦       ¦   ¦       utils.py
+¦   ¦       ¦   ¦       _test_bad_register.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       __main__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---utils
+¦   ¦       ¦   ¦   ¦   binary.py
+¦   ¦       ¦   ¦   ¦   decor.py
+¦   ¦       ¦   ¦   ¦   des.py
+¦   ¦       ¦   ¦   ¦   handlers.py
+¦   ¦       ¦   ¦   ¦   md4.py
+¦   ¦       ¦   ¦   ¦   pbkdf2.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---compat
+¦   ¦       ¦   ¦   ¦   ¦   _ordered_dict.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           binary.cpython-313.pyc
+¦   ¦       ¦   ¦           decor.cpython-313.pyc
+¦   ¦       ¦   ¦           handlers.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---_data
+¦   ¦       ¦   ¦   +---wordsets
+¦   ¦       ¦   ¦           bip39.txt
+¦   ¦       ¦   ¦           eff_long.txt
+¦   ¦       ¦   ¦           eff_prefixed.txt
+¦   ¦       ¦   ¦           eff_short.txt
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           context.cpython-313.pyc
+¦   ¦       ¦           exc.cpython-313.pyc
+¦   ¦       ¦           ifc.cpython-313.pyc
+¦   ¦       ¦           registry.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---passlib-1.7.4.dist-info
+¦   ¦       ¦       INSTALLER
+¦   ¦       ¦       LICENSE
+¦   ¦       ¦       METADATA
+¦   ¦       ¦       RECORD
+¦   ¦       ¦       REQUESTED
+¦   ¦       ¦       top_level.txt
+¦   ¦       ¦       WHEEL
+¦   ¦       ¦       zip-safe
+¦   ¦       ¦       
+¦   ¦       +---psycopg
+¦   ¦       ¦   ¦   abc.py
+¦   ¦       ¦   ¦   adapt.py
+¦   ¦       ¦   ¦   client_cursor.py
+¦   ¦       ¦   ¦   connection.py
+¦   ¦       ¦   ¦   connection_async.py
+¦   ¦       ¦   ¦   conninfo.py
+¦   ¦       ¦   ¦   copy.py
+¦   ¦       ¦   ¦   cursor.py
+¦   ¦       ¦   ¦   cursor_async.py
+¦   ¦       ¦   ¦   dbapi20.py
+¦   ¦       ¦   ¦   errors.py
+¦   ¦       ¦   ¦   generators.py
+¦   ¦       ¦   ¦   postgres.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   raw_cursor.py
+¦   ¦       ¦   ¦   rows.py
+¦   ¦       ¦   ¦   sql.py
+¦   ¦       ¦   ¦   transaction.py
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   waiting.py
+¦   ¦       ¦   ¦   _acompat.py
+¦   ¦       ¦   ¦   _adapters_map.py
+¦   ¦       ¦   ¦   _capabilities.py
+¦   ¦       ¦   ¦   _cmodule.py
+¦   ¦       ¦   ¦   _column.py
+¦   ¦       ¦   ¦   _compat.py
+¦   ¦       ¦   ¦   _connection_base.py
+¦   ¦       ¦   ¦   _connection_info.py
+¦   ¦       ¦   ¦   _conninfo_attempts.py
+¦   ¦       ¦   ¦   _conninfo_attempts_async.py
+¦   ¦       ¦   ¦   _conninfo_utils.py
+¦   ¦       ¦   ¦   _copy.py
+¦   ¦       ¦   ¦   _copy_async.py
+¦   ¦       ¦   ¦   _copy_base.py
+¦   ¦       ¦   ¦   _cursor_base.py
+¦   ¦       ¦   ¦   _dns.py
+¦   ¦       ¦   ¦   _encodings.py
+¦   ¦       ¦   ¦   _enums.py
+¦   ¦       ¦   ¦   _oids.py
+¦   ¦       ¦   ¦   _pipeline.py
+¦   ¦       ¦   ¦   _pipeline_async.py
+¦   ¦       ¦   ¦   _pipeline_base.py
+¦   ¦       ¦   ¦   _preparing.py
+¦   ¦       ¦   ¦   _py_transformer.py
+¦   ¦       ¦   ¦   _queries.py
+¦   ¦       ¦   ¦   _server_cursor.py
+¦   ¦       ¦   ¦   _server_cursor_async.py
+¦   ¦       ¦   ¦   _server_cursor_base.py
+¦   ¦       ¦   ¦   _struct.py
+¦   ¦       ¦   ¦   _tpc.py
+¦   ¦       ¦   ¦   _transformer.py
+¦   ¦       ¦   ¦   _tstrings.py
+¦   ¦       ¦   ¦   _typeinfo.py
+¦   ¦       ¦   ¦   _typemod.py
+¦   ¦       ¦   ¦   _tz.py
+¦   ¦       ¦   ¦   _wrappers.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---crdb
+¦   ¦       ¦   ¦       connection.py
+¦   ¦       ¦   ¦       _types.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---pq
+¦   ¦       ¦   ¦   ¦   abc.py
+¦   ¦       ¦   ¦   ¦   misc.py
+¦   ¦       ¦   ¦   ¦   pq_ctypes.py
+¦   ¦       ¦   ¦   ¦   _debug.py
+¦   ¦       ¦   ¦   ¦   _enums.py
+¦   ¦       ¦   ¦   ¦   _pq_ctypes.py
+¦   ¦       ¦   ¦   ¦   _pq_ctypes.pyi
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           abc.cpython-313.pyc
+¦   ¦       ¦   ¦           misc.cpython-313.pyc
+¦   ¦       ¦   ¦           _enums.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---types
+¦   ¦       ¦   ¦   ¦   array.py
+¦   ¦       ¦   ¦   ¦   bool.py
+¦   ¦       ¦   ¦   ¦   composite.py
+¦   ¦       ¦   ¦   ¦   datetime.py
+¦   ¦       ¦   ¦   ¦   enum.py
+¦   ¦       ¦   ¦   ¦   hstore.py
+¦   ¦       ¦   ¦   ¦   json.py
+¦   ¦       ¦   ¦   ¦   multirange.py
+¦   ¦       ¦   ¦   ¦   net.py
+¦   ¦       ¦   ¦   ¦   none.py
+¦   ¦       ¦   ¦   ¦   numeric.py
+¦   ¦       ¦   ¦   ¦   numpy.py
+¦   ¦       ¦   ¦   ¦   range.py
+¦   ¦       ¦   ¦   ¦   shapely.py
+¦   ¦       ¦   ¦   ¦   string.py
+¦   ¦       ¦   ¦   ¦   uuid.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           array.cpython-313.pyc
+¦   ¦       ¦   ¦           bool.cpython-313.pyc
+¦   ¦       ¦   ¦           composite.cpython-313.pyc
+¦   ¦       ¦   ¦           datetime.cpython-313.pyc
+¦   ¦       ¦   ¦           enum.cpython-313.pyc
+¦   ¦       ¦   ¦           json.cpython-313.pyc
+¦   ¦       ¦   ¦           multirange.cpython-313.pyc
+¦   ¦       ¦   ¦           net.cpython-313.pyc
+¦   ¦       ¦   ¦           none.cpython-313.pyc
+¦   ¦       ¦   ¦           numeric.cpython-313.pyc
+¦   ¦       ¦   ¦           numpy.cpython-313.pyc
+¦   ¦       ¦   ¦           range.cpython-313.pyc
+¦   ¦       ¦   ¦           string.cpython-313.pyc
+¦   ¦       ¦   ¦           uuid.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           abc.cpython-313.pyc
+¦   ¦       ¦           adapt.cpython-313.pyc
+¦   ¦       ¦           client_cursor.cpython-313.pyc
+¦   ¦       ¦           connection.cpython-313.pyc
+¦   ¦       ¦           connection_async.cpython-313.pyc
+¦   ¦       ¦           conninfo.cpython-313.pyc
+¦   ¦       ¦           copy.cpython-313.pyc
+¦   ¦       ¦           cursor.cpython-313.pyc
+¦   ¦       ¦           cursor_async.cpython-313.pyc
+¦   ¦       ¦           dbapi20.cpython-313.pyc
+¦   ¦       ¦           errors.cpython-313.pyc
+¦   ¦       ¦           generators.cpython-313.pyc
+¦   ¦       ¦           postgres.cpython-313.pyc
+¦   ¦       ¦           raw_cursor.cpython-313.pyc
+¦   ¦       ¦           rows.cpython-313.pyc
+¦   ¦       ¦           sql.cpython-313.pyc
+¦   ¦       ¦           transaction.cpython-313.pyc
+¦   ¦       ¦           version.cpython-313.pyc
+¦   ¦       ¦           waiting.cpython-313.pyc
+¦   ¦       ¦           _acompat.cpython-313.pyc
+¦   ¦       ¦           _adapters_map.cpython-313.pyc
+¦   ¦       ¦           _capabilities.cpython-313.pyc
+¦   ¦       ¦           _cmodule.cpython-313.pyc
+¦   ¦       ¦           _column.cpython-313.pyc
+¦   ¦       ¦           _compat.cpython-313.pyc
+¦   ¦       ¦           _connection_base.cpython-313.pyc
+¦   ¦       ¦           _connection_info.cpython-313.pyc
+¦   ¦       ¦           _conninfo_attempts.cpython-313.pyc
+¦   ¦       ¦           _conninfo_attempts_async.cpython-313.pyc
+¦   ¦       ¦           _conninfo_utils.cpython-313.pyc
+¦   ¦       ¦           _copy.cpython-313.pyc
+¦   ¦       ¦           _copy_async.cpython-313.pyc
+¦   ¦       ¦           _copy_base.cpython-313.pyc
+¦   ¦       ¦           _cursor_base.cpython-313.pyc
+¦   ¦       ¦           _encodings.cpython-313.pyc
+¦   ¦       ¦           _enums.cpython-313.pyc
+¦   ¦       ¦           _oids.cpython-313.pyc
+¦   ¦       ¦           _pipeline.cpython-313.pyc
+¦   ¦       ¦           _pipeline_async.cpython-313.pyc
+¦   ¦       ¦           _pipeline_base.cpython-313.pyc
+¦   ¦       ¦           _preparing.cpython-313.pyc
+¦   ¦       ¦           _queries.cpython-313.pyc
+¦   ¦       ¦           _server_cursor.cpython-313.pyc
+¦   ¦       ¦           _server_cursor_async.cpython-313.pyc
+¦   ¦       ¦           _server_cursor_base.cpython-313.pyc
+¦   ¦       ¦           _struct.cpython-313.pyc
+¦   ¦       ¦           _tpc.cpython-313.pyc
+¦   ¦       ¦           _transformer.cpython-313.pyc
+¦   ¦       ¦           _tstrings.cpython-313.pyc
+¦   ¦       ¦           _typeinfo.cpython-313.pyc
+¦   ¦       ¦           _typemod.cpython-313.pyc
+¦   ¦       ¦           _tz.cpython-313.pyc
+¦   ¦       ¦           _wrappers.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---psycopg-3.3.4.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---psycopg_binary
+¦   ¦       ¦   ¦   pq.c
+¦   ¦       ¦   ¦   pq.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   _psycopg.c
+¦   ¦       ¦   ¦   _psycopg.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   _psycopg.pyi
+¦   ¦       ¦   ¦   _uuid.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---types
+¦   ¦       ¦   ¦       numutils.c
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           version.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---psycopg_binary-3.3.4.dist-info
+¦   ¦       ¦   ¦   DELVEWHEEL
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---psycopg_binary.libs
+¦   ¦       ¦       libcrypto-3-x64-c53435a8880f98b135600f385ff4a29c.dll
+¦   ¦       ¦       libpq-c1aa12675a4a4eb6ec30f8028d8424d1.dll
+¦   ¦       ¦       libssl-3-x64-0d9764d87be2581087058e95592df9bf.dll
+¦   ¦       ¦       
+¦   ¦       +---pyasn1
+¦   ¦       ¦   ¦   debug.py
+¦   ¦       ¦   ¦   error.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---codec
+¦   ¦       ¦   ¦   ¦   streaming.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---ber
+¦   ¦       ¦   ¦   ¦       decoder.py
+¦   ¦       ¦   ¦   ¦       encoder.py
+¦   ¦       ¦   ¦   ¦       eoo.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---cer
+¦   ¦       ¦   ¦   ¦       decoder.py
+¦   ¦       ¦   ¦   ¦       encoder.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---der
+¦   ¦       ¦   ¦   ¦       decoder.py
+¦   ¦       ¦   ¦   ¦       encoder.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---native
+¦   ¦       ¦   ¦           decoder.py
+¦   ¦       ¦   ¦           encoder.py
+¦   ¦       ¦   ¦           __init__.py
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---compat
+¦   ¦       ¦   ¦       integer.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---type
+¦   ¦       ¦           base.py
+¦   ¦       ¦           char.py
+¦   ¦       ¦           constraint.py
+¦   ¦       ¦           error.py
+¦   ¦       ¦           namedtype.py
+¦   ¦       ¦           namedval.py
+¦   ¦       ¦           opentype.py
+¦   ¦       ¦           tag.py
+¦   ¦       ¦           tagmap.py
+¦   ¦       ¦           univ.py
+¦   ¦       ¦           useful.py
+¦   ¦       ¦           __init__.py
+¦   ¦       ¦           
+¦   ¦       +---pyasn1-0.6.4.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   zip-safe
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.rst
+¦   ¦       ¦           
+¦   ¦       +---pycparser
+¦   ¦       ¦       ast_transforms.py
+¦   ¦       ¦       c_ast.py
+¦   ¦       ¦       c_generator.py
+¦   ¦       ¦       c_lexer.py
+¦   ¦       ¦       c_parser.py
+¦   ¦       ¦       _ast_gen.py
+¦   ¦       ¦       _c_ast.cfg
+¦   ¦       ¦       __init__.py
+¦   ¦       ¦       
+¦   ¦       +---pycparser-3.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---pydantic
+¦   ¦       ¦   ¦   aliases.py
+¦   ¦       ¦   ¦   alias_generators.py
+¦   ¦       ¦   ¦   annotated_handlers.py
+¦   ¦       ¦   ¦   class_validators.py
+¦   ¦       ¦   ¦   color.py
+¦   ¦       ¦   ¦   config.py
+¦   ¦       ¦   ¦   dataclasses.py
+¦   ¦       ¦   ¦   datetime_parse.py
+¦   ¦       ¦   ¦   decorator.py
+¦   ¦       ¦   ¦   env_settings.py
+¦   ¦       ¦   ¦   errors.py
+¦   ¦       ¦   ¦   error_wrappers.py
+¦   ¦       ¦   ¦   fields.py
+¦   ¦       ¦   ¦   functional_serializers.py
+¦   ¦       ¦   ¦   functional_validators.py
+¦   ¦       ¦   ¦   generics.py
+¦   ¦       ¦   ¦   json.py
+¦   ¦       ¦   ¦   json_schema.py
+¦   ¦       ¦   ¦   main.py
+¦   ¦       ¦   ¦   mypy.py
+¦   ¦       ¦   ¦   networks.py
+¦   ¦       ¦   ¦   parse.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   root_model.py
+¦   ¦       ¦   ¦   schema.py
+¦   ¦       ¦   ¦   tools.py
+¦   ¦       ¦   ¦   types.py
+¦   ¦       ¦   ¦   type_adapter.py
+¦   ¦       ¦   ¦   typing.py
+¦   ¦       ¦   ¦   utils.py
+¦   ¦       ¦   ¦   validate_call_decorator.py
+¦   ¦       ¦   ¦   validators.py
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   warnings.py
+¦   ¦       ¦   ¦   _migration.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---deprecated
+¦   ¦       ¦   ¦       class_validators.py
+¦   ¦       ¦   ¦       config.py
+¦   ¦       ¦   ¦       copy_internals.py
+¦   ¦       ¦   ¦       decorator.py
+¦   ¦       ¦   ¦       json.py
+¦   ¦       ¦   ¦       parse.py
+¦   ¦       ¦   ¦       tools.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---experimental
+¦   ¦       ¦   ¦       arguments_schema.py
+¦   ¦       ¦   ¦       missing_sentinel.py
+¦   ¦       ¦   ¦       pipeline.py
+¦   ¦       ¦   ¦       __init__.py
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---plugin
+¦   ¦       ¦   ¦   ¦   _loader.py
+¦   ¦       ¦   ¦   ¦   _schema_validator.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _loader.cpython-313.pyc
+¦   ¦       ¦   ¦           _schema_validator.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---v1
+¦   ¦       ¦   ¦   ¦   annotated_types.py
+¦   ¦       ¦   ¦   ¦   class_validators.py
+¦   ¦       ¦   ¦   ¦   color.py
+¦   ¦       ¦   ¦   ¦   config.py
+¦   ¦       ¦   ¦   ¦   dataclasses.py
+¦   ¦       ¦   ¦   ¦   datetime_parse.py
+¦   ¦       ¦   ¦   ¦   decorator.py
+¦   ¦       ¦   ¦   ¦   env_settings.py
+¦   ¦       ¦   ¦   ¦   errors.py
+¦   ¦       ¦   ¦   ¦   error_wrappers.py
+¦   ¦       ¦   ¦   ¦   fields.py
+¦   ¦       ¦   ¦   ¦   generics.py
+¦   ¦       ¦   ¦   ¦   json.py
+¦   ¦       ¦   ¦   ¦   main.py
+¦   ¦       ¦   ¦   ¦   mypy.py
+¦   ¦       ¦   ¦   ¦   networks.py
+¦   ¦       ¦   ¦   ¦   parse.py
+¦   ¦       ¦   ¦   ¦   py.typed
+¦   ¦       ¦   ¦   ¦   schema.py
+¦   ¦       ¦   ¦   ¦   tools.py
+¦   ¦       ¦   ¦   ¦   types.py
+¦   ¦       ¦   ¦   ¦   typing.py
+¦   ¦       ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   validators.py
+¦   ¦       ¦   ¦   ¦   version.py
+¦   ¦       ¦   ¦   ¦   _hypothesis_plugin.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           annotated_types.cpython-313.pyc
+¦   ¦       ¦   ¦           class_validators.cpython-313.pyc
+¦   ¦       ¦   ¦           color.cpython-313.pyc
+¦   ¦       ¦   ¦           config.cpython-313.pyc
+¦   ¦       ¦   ¦           dataclasses.cpython-313.pyc
+¦   ¦       ¦   ¦           datetime_parse.cpython-313.pyc
+¦   ¦       ¦   ¦           decorator.cpython-313.pyc
+¦   ¦       ¦   ¦           env_settings.cpython-313.pyc
+¦   ¦       ¦   ¦           errors.cpython-313.pyc
+¦   ¦       ¦   ¦           error_wrappers.cpython-313.pyc
+¦   ¦       ¦   ¦           fields.cpython-313.pyc
+¦   ¦       ¦   ¦           json.cpython-313.pyc
+¦   ¦       ¦   ¦           main.cpython-313.pyc
+¦   ¦       ¦   ¦           networks.cpython-313.pyc
+¦   ¦       ¦   ¦           parse.cpython-313.pyc
+¦   ¦       ¦   ¦           schema.cpython-313.pyc
+¦   ¦       ¦   ¦           tools.cpython-313.pyc
+¦   ¦       ¦   ¦           types.cpython-313.pyc
+¦   ¦       ¦   ¦           typing.cpython-313.pyc
+¦   ¦       ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦           validators.cpython-313.pyc
+¦   ¦       ¦   ¦           version.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---_internal
+¦   ¦       ¦   ¦   ¦   _config.py
+¦   ¦       ¦   ¦   ¦   _core_metadata.py
+¦   ¦       ¦   ¦   ¦   _core_utils.py
+¦   ¦       ¦   ¦   ¦   _dataclasses.py
+¦   ¦       ¦   ¦   ¦   _decorators.py
+¦   ¦       ¦   ¦   ¦   _decorators_v1.py
+¦   ¦       ¦   ¦   ¦   _discriminated_union.py
+¦   ¦       ¦   ¦   ¦   _docs_extraction.py
+¦   ¦       ¦   ¦   ¦   _fields.py
+¦   ¦       ¦   ¦   ¦   _forward_ref.py
+¦   ¦       ¦   ¦   ¦   _generate_schema.py
+¦   ¦       ¦   ¦   ¦   _generics.py
+¦   ¦       ¦   ¦   ¦   _git.py
+¦   ¦       ¦   ¦   ¦   _import_utils.py
+¦   ¦       ¦   ¦   ¦   _internal_dataclass.py
+¦   ¦       ¦   ¦   ¦   _known_annotated_metadata.py
+¦   ¦       ¦   ¦   ¦   _mock_val_ser.py
+¦   ¦       ¦   ¦   ¦   _model_construction.py
+¦   ¦       ¦   ¦   ¦   _namespace_utils.py
+¦   ¦       ¦   ¦   ¦   _repr.py
+¦   ¦       ¦   ¦   ¦   _schema_gather.py
+¦   ¦       ¦   ¦   ¦   _schema_generation_shared.py
+¦   ¦       ¦   ¦   ¦   _serializers.py
+¦   ¦       ¦   ¦   ¦   _signature.py
+¦   ¦       ¦   ¦   ¦   _typing_extra.py
+¦   ¦       ¦   ¦   ¦   _utils.py
+¦   ¦       ¦   ¦   ¦   _validate_call.py
+¦   ¦       ¦   ¦   ¦   _validators.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _config.cpython-313.pyc
+¦   ¦       ¦   ¦           _core_metadata.cpython-313.pyc
+¦   ¦       ¦   ¦           _core_utils.cpython-313.pyc
+¦   ¦       ¦   ¦           _dataclasses.cpython-313.pyc
+¦   ¦       ¦   ¦           _decorators.cpython-313.pyc
+¦   ¦       ¦   ¦           _discriminated_union.cpython-313.pyc
+¦   ¦       ¦   ¦           _docs_extraction.cpython-313.pyc
+¦   ¦       ¦   ¦           _fields.cpython-313.pyc
+¦   ¦       ¦   ¦           _forward_ref.cpython-313.pyc
+¦   ¦       ¦   ¦           _generate_schema.cpython-313.pyc
+¦   ¦       ¦   ¦           _generics.cpython-313.pyc
+¦   ¦       ¦   ¦           _import_utils.cpython-313.pyc
+¦   ¦       ¦   ¦           _internal_dataclass.cpython-313.pyc
+¦   ¦       ¦   ¦           _known_annotated_metadata.cpython-313.pyc
+¦   ¦       ¦   ¦           _mock_val_ser.cpython-313.pyc
+¦   ¦       ¦   ¦           _model_construction.cpython-313.pyc
+¦   ¦       ¦   ¦           _namespace_utils.cpython-313.pyc
+¦   ¦       ¦   ¦           _repr.cpython-313.pyc
+¦   ¦       ¦   ¦           _schema_gather.cpython-313.pyc
+¦   ¦       ¦   ¦           _schema_generation_shared.cpython-313.pyc
+¦   ¦       ¦   ¦           _signature.cpython-313.pyc
+¦   ¦       ¦   ¦           _typing_extra.cpython-313.pyc
+¦   ¦       ¦   ¦           _utils.cpython-313.pyc
+¦   ¦       ¦   ¦           _validators.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           aliases.cpython-313.pyc
+¦   ¦       ¦           alias_generators.cpython-313.pyc
+¦   ¦       ¦           annotated_handlers.cpython-313.pyc
+¦   ¦       ¦           color.cpython-313.pyc
+¦   ¦       ¦           config.cpython-313.pyc
+¦   ¦       ¦           dataclasses.cpython-313.pyc
+¦   ¦       ¦           errors.cpython-313.pyc
+¦   ¦       ¦           fields.cpython-313.pyc
+¦   ¦       ¦           functional_validators.cpython-313.pyc
+¦   ¦       ¦           json_schema.cpython-313.pyc
+¦   ¦       ¦           main.cpython-313.pyc
+¦   ¦       ¦           networks.cpython-313.pyc
+¦   ¦       ¦           root_model.cpython-313.pyc
+¦   ¦       ¦           types.cpython-313.pyc
+¦   ¦       ¦           type_adapter.cpython-313.pyc
+¦   ¦       ¦           version.cpython-313.pyc
+¦   ¦       ¦           warnings.cpython-313.pyc
+¦   ¦       ¦           _migration.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---pydantic-2.13.4.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---pydantic_core
+¦   ¦       ¦   ¦   core_schema.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   _pydantic_core.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   _pydantic_core.pyi
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           core_schema.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---pydantic_core-2.46.4.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦   ¦       LICENSE
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---sboms
+¦   ¦       ¦           pydantic-core.cyclonedx.json
+¦   ¦       ¦           
+¦   ¦       +---pydantic_settings
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   main.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   utils.py
+¦   ¦       ¦   ¦   version.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---sources
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   types.py
+¦   ¦       ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---providers
+¦   ¦       ¦   ¦   ¦   ¦   aws.py
+¦   ¦       ¦   ¦   ¦   ¦   azure.py
+¦   ¦       ¦   ¦   ¦   ¦   cli.py
+¦   ¦       ¦   ¦   ¦   ¦   dotenv.py
+¦   ¦       ¦   ¦   ¦   ¦   env.py
+¦   ¦       ¦   ¦   ¦   ¦   gcp.py
+¦   ¦       ¦   ¦   ¦   ¦   json.py
+¦   ¦       ¦   ¦   ¦   ¦   nested_secrets.py
+¦   ¦       ¦   ¦   ¦   ¦   pyproject.py
+¦   ¦       ¦   ¦   ¦   ¦   secrets.py
+¦   ¦       ¦   ¦   ¦   ¦   toml.py
+¦   ¦       ¦   ¦   ¦   ¦   yaml.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           aws.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           azure.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           cli.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           dotenv.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           env.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           gcp.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           json.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           nested_secrets.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           pyproject.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           secrets.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           toml.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           yaml.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           types.cpython-313.pyc
+¦   ¦       ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           main.cpython-313.pyc
+¦   ¦       ¦           utils.cpython-313.pyc
+¦   ¦       ¦           version.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---pydantic_settings-2.14.2.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---python_dotenv-1.2.2.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---python_jose-3.5.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---python_multipart
+¦   ¦       ¦   ¦   decoders.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   multipart.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           decoders.cpython-313.pyc
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           multipart.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---python_multipart-0.0.32.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.txt
+¦   ¦       ¦           
+¦   ¦       +---rsa
+¦   ¦       ¦       asn1.py
+¦   ¦       ¦       cli.py
+¦   ¦       ¦       common.py
+¦   ¦       ¦       core.py
+¦   ¦       ¦       key.py
+¦   ¦       ¦       parallel.py
+¦   ¦       ¦       pem.py
+¦   ¦       ¦       pkcs1.py
+¦   ¦       ¦       pkcs1_v2.py
+¦   ¦       ¦       prime.py
+¦   ¦       ¦       py.typed
+¦   ¦       ¦       randnum.py
+¦   ¦       ¦       transform.py
+¦   ¦       ¦       util.py
+¦   ¦       ¦       __init__.py
+¦   ¦       ¦       
+¦   ¦       +---rsa-4.9.1.dist-info
+¦   ¦       ¦       entry_points.txt
+¦   ¦       ¦       INSTALLER
+¦   ¦       ¦       LICENSE
+¦   ¦       ¦       METADATA
+¦   ¦       ¦       RECORD
+¦   ¦       ¦       REQUESTED
+¦   ¦       ¦       WHEEL
+¦   ¦       ¦       
+¦   ¦       +---six-1.17.0.dist-info
+¦   ¦       ¦       INSTALLER
+¦   ¦       ¦       LICENSE
+¦   ¦       ¦       METADATA
+¦   ¦       ¦       RECORD
+¦   ¦       ¦       REQUESTED
+¦   ¦       ¦       top_level.txt
+¦   ¦       ¦       WHEEL
+¦   ¦       ¦       
+¦   ¦       +---sqlalchemy
+¦   ¦       ¦   ¦   events.py
+¦   ¦       ¦   ¦   exc.py
+¦   ¦       ¦   ¦   inspection.py
+¦   ¦       ¦   ¦   log.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   schema.py
+¦   ¦       ¦   ¦   types.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---connectors
+¦   ¦       ¦   ¦   ¦   aioodbc.py
+¦   ¦       ¦   ¦   ¦   asyncio.py
+¦   ¦       ¦   ¦   ¦   pyodbc.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           asyncio.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---cyextension
+¦   ¦       ¦   ¦   ¦   collections.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   ¦   collections.pyx
+¦   ¦       ¦   ¦   ¦   immutabledict.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   ¦   immutabledict.pxd
+¦   ¦       ¦   ¦   ¦   immutabledict.pyx
+¦   ¦       ¦   ¦   ¦   processors.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   ¦   processors.pyx
+¦   ¦       ¦   ¦   ¦   resultproxy.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   ¦   resultproxy.pyx
+¦   ¦       ¦   ¦   ¦   util.cp313-win_amd64.pyd
+¦   ¦       ¦   ¦   ¦   util.pyx
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---dialects
+¦   ¦       ¦   ¦   ¦   type_migration_guidelines.txt
+¦   ¦       ¦   ¦   ¦   _typing.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---mssql
+¦   ¦       ¦   ¦   ¦       aioodbc.py
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       information_schema.py
+¦   ¦       ¦   ¦   ¦       json.py
+¦   ¦       ¦   ¦   ¦       provision.py
+¦   ¦       ¦   ¦   ¦       pymssql.py
+¦   ¦       ¦   ¦   ¦       pyodbc.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---mysql
+¦   ¦       ¦   ¦   ¦       aiomysql.py
+¦   ¦       ¦   ¦   ¦       asyncmy.py
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       cymysql.py
+¦   ¦       ¦   ¦   ¦       dml.py
+¦   ¦       ¦   ¦   ¦       enumerated.py
+¦   ¦       ¦   ¦   ¦       expression.py
+¦   ¦       ¦   ¦   ¦       json.py
+¦   ¦       ¦   ¦   ¦       mariadb.py
+¦   ¦       ¦   ¦   ¦       mariadbconnector.py
+¦   ¦       ¦   ¦   ¦       mysqlconnector.py
+¦   ¦       ¦   ¦   ¦       mysqldb.py
+¦   ¦       ¦   ¦   ¦       provision.py
+¦   ¦       ¦   ¦   ¦       pymysql.py
+¦   ¦       ¦   ¦   ¦       pyodbc.py
+¦   ¦       ¦   ¦   ¦       reflection.py
+¦   ¦       ¦   ¦   ¦       reserved_words.py
+¦   ¦       ¦   ¦   ¦       types.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---oracle
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       cx_oracle.py
+¦   ¦       ¦   ¦   ¦       dictionary.py
+¦   ¦       ¦   ¦   ¦       oracledb.py
+¦   ¦       ¦   ¦   ¦       provision.py
+¦   ¦       ¦   ¦   ¦       types.py
+¦   ¦       ¦   ¦   ¦       vector.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---postgresql
+¦   ¦       ¦   ¦   ¦   ¦   array.py
+¦   ¦       ¦   ¦   ¦   ¦   asyncpg.py
+¦   ¦       ¦   ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   ¦   dml.py
+¦   ¦       ¦   ¦   ¦   ¦   ext.py
+¦   ¦       ¦   ¦   ¦   ¦   hstore.py
+¦   ¦       ¦   ¦   ¦   ¦   json.py
+¦   ¦       ¦   ¦   ¦   ¦   named_types.py
+¦   ¦       ¦   ¦   ¦   ¦   operators.py
+¦   ¦       ¦   ¦   ¦   ¦   pg8000.py
+¦   ¦       ¦   ¦   ¦   ¦   pg_catalog.py
+¦   ¦       ¦   ¦   ¦   ¦   provision.py
+¦   ¦       ¦   ¦   ¦   ¦   psycopg.py
+¦   ¦       ¦   ¦   ¦   ¦   psycopg2.py
+¦   ¦       ¦   ¦   ¦   ¦   psycopg2cffi.py
+¦   ¦       ¦   ¦   ¦   ¦   ranges.py
+¦   ¦       ¦   ¦   ¦   ¦   types.py
+¦   ¦       ¦   ¦   ¦   ¦   _psycopg_common.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           array.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           asyncpg.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           dml.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           ext.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           hstore.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           json.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           named_types.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           operators.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           pg8000.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           pg_catalog.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           psycopg.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           psycopg2.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           psycopg2cffi.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           ranges.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           types.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           _psycopg_common.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---sqlite
+¦   ¦       ¦   ¦   ¦       aiosqlite.py
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       dml.py
+¦   ¦       ¦   ¦   ¦       json.py
+¦   ¦       ¦   ¦   ¦       provision.py
+¦   ¦       ¦   ¦   ¦       pysqlcipher.py
+¦   ¦       ¦   ¦   ¦       pysqlite.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           _typing.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---engine
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   characteristics.py
+¦   ¦       ¦   ¦   ¦   create.py
+¦   ¦       ¦   ¦   ¦   cursor.py
+¦   ¦       ¦   ¦   ¦   default.py
+¦   ¦       ¦   ¦   ¦   events.py
+¦   ¦       ¦   ¦   ¦   interfaces.py
+¦   ¦       ¦   ¦   ¦   mock.py
+¦   ¦       ¦   ¦   ¦   processors.py
+¦   ¦       ¦   ¦   ¦   reflection.py
+¦   ¦       ¦   ¦   ¦   result.py
+¦   ¦       ¦   ¦   ¦   row.py
+¦   ¦       ¦   ¦   ¦   strategies.py
+¦   ¦       ¦   ¦   ¦   url.py
+¦   ¦       ¦   ¦   ¦   util.py
+¦   ¦       ¦   ¦   ¦   _py_processors.py
+¦   ¦       ¦   ¦   ¦   _py_row.py
+¦   ¦       ¦   ¦   ¦   _py_util.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           characteristics.cpython-313.pyc
+¦   ¦       ¦   ¦           create.cpython-313.pyc
+¦   ¦       ¦   ¦           cursor.cpython-313.pyc
+¦   ¦       ¦   ¦           default.cpython-313.pyc
+¦   ¦       ¦   ¦           events.cpython-313.pyc
+¦   ¦       ¦   ¦           interfaces.cpython-313.pyc
+¦   ¦       ¦   ¦           mock.cpython-313.pyc
+¦   ¦       ¦   ¦           processors.cpython-313.pyc
+¦   ¦       ¦   ¦           reflection.cpython-313.pyc
+¦   ¦       ¦   ¦           result.cpython-313.pyc
+¦   ¦       ¦   ¦           row.cpython-313.pyc
+¦   ¦       ¦   ¦           strategies.cpython-313.pyc
+¦   ¦       ¦   ¦           url.cpython-313.pyc
+¦   ¦       ¦   ¦           util.cpython-313.pyc
+¦   ¦       ¦   ¦           _py_processors.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---event
+¦   ¦       ¦   ¦   ¦   api.py
+¦   ¦       ¦   ¦   ¦   attr.py
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   legacy.py
+¦   ¦       ¦   ¦   ¦   registry.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           api.cpython-313.pyc
+¦   ¦       ¦   ¦           attr.cpython-313.pyc
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           legacy.cpython-313.pyc
+¦   ¦       ¦   ¦           registry.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---ext
+¦   ¦       ¦   ¦   ¦   associationproxy.py
+¦   ¦       ¦   ¦   ¦   automap.py
+¦   ¦       ¦   ¦   ¦   baked.py
+¦   ¦       ¦   ¦   ¦   compiler.py
+¦   ¦       ¦   ¦   ¦   horizontal_shard.py
+¦   ¦       ¦   ¦   ¦   hybrid.py
+¦   ¦       ¦   ¦   ¦   indexable.py
+¦   ¦       ¦   ¦   ¦   instrumentation.py
+¦   ¦       ¦   ¦   ¦   mutable.py
+¦   ¦       ¦   ¦   ¦   orderinglist.py
+¦   ¦       ¦   ¦   ¦   serializer.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---asyncio
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       engine.py
+¦   ¦       ¦   ¦   ¦       exc.py
+¦   ¦       ¦   ¦   ¦       result.py
+¦   ¦       ¦   ¦   ¦       scoping.py
+¦   ¦       ¦   ¦   ¦       session.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---declarative
+¦   ¦       ¦   ¦   ¦       extensions.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---mypy
+¦   ¦       ¦   ¦   ¦       apply.py
+¦   ¦       ¦   ¦   ¦       decl_class.py
+¦   ¦       ¦   ¦   ¦       infer.py
+¦   ¦       ¦   ¦   ¦       names.py
+¦   ¦       ¦   ¦   ¦       plugin.py
+¦   ¦       ¦   ¦   ¦       util.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           compiler.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---future
+¦   ¦       ¦   ¦   ¦   engine.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           engine.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---orm
+¦   ¦       ¦   ¦   ¦   attributes.py
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   bulk_persistence.py
+¦   ¦       ¦   ¦   ¦   clsregistry.py
+¦   ¦       ¦   ¦   ¦   collections.py
+¦   ¦       ¦   ¦   ¦   context.py
+¦   ¦       ¦   ¦   ¦   decl_api.py
+¦   ¦       ¦   ¦   ¦   decl_base.py
+¦   ¦       ¦   ¦   ¦   dependency.py
+¦   ¦       ¦   ¦   ¦   descriptor_props.py
+¦   ¦       ¦   ¦   ¦   dynamic.py
+¦   ¦       ¦   ¦   ¦   evaluator.py
+¦   ¦       ¦   ¦   ¦   events.py
+¦   ¦       ¦   ¦   ¦   exc.py
+¦   ¦       ¦   ¦   ¦   identity.py
+¦   ¦       ¦   ¦   ¦   instrumentation.py
+¦   ¦       ¦   ¦   ¦   interfaces.py
+¦   ¦       ¦   ¦   ¦   loading.py
+¦   ¦       ¦   ¦   ¦   mapped_collection.py
+¦   ¦       ¦   ¦   ¦   mapper.py
+¦   ¦       ¦   ¦   ¦   path_registry.py
+¦   ¦       ¦   ¦   ¦   persistence.py
+¦   ¦       ¦   ¦   ¦   properties.py
+¦   ¦       ¦   ¦   ¦   query.py
+¦   ¦       ¦   ¦   ¦   relationships.py
+¦   ¦       ¦   ¦   ¦   scoping.py
+¦   ¦       ¦   ¦   ¦   session.py
+¦   ¦       ¦   ¦   ¦   state.py
+¦   ¦       ¦   ¦   ¦   state_changes.py
+¦   ¦       ¦   ¦   ¦   strategies.py
+¦   ¦       ¦   ¦   ¦   strategy_options.py
+¦   ¦       ¦   ¦   ¦   sync.py
+¦   ¦       ¦   ¦   ¦   unitofwork.py
+¦   ¦       ¦   ¦   ¦   util.py
+¦   ¦       ¦   ¦   ¦   writeonly.py
+¦   ¦       ¦   ¦   ¦   _orm_constructors.py
+¦   ¦       ¦   ¦   ¦   _typing.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           attributes.cpython-313.pyc
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           bulk_persistence.cpython-313.pyc
+¦   ¦       ¦   ¦           clsregistry.cpython-313.pyc
+¦   ¦       ¦   ¦           collections.cpython-313.pyc
+¦   ¦       ¦   ¦           context.cpython-313.pyc
+¦   ¦       ¦   ¦           decl_api.cpython-313.pyc
+¦   ¦       ¦   ¦           decl_base.cpython-313.pyc
+¦   ¦       ¦   ¦           dependency.cpython-313.pyc
+¦   ¦       ¦   ¦           descriptor_props.cpython-313.pyc
+¦   ¦       ¦   ¦           dynamic.cpython-313.pyc
+¦   ¦       ¦   ¦           evaluator.cpython-313.pyc
+¦   ¦       ¦   ¦           events.cpython-313.pyc
+¦   ¦       ¦   ¦           exc.cpython-313.pyc
+¦   ¦       ¦   ¦           identity.cpython-313.pyc
+¦   ¦       ¦   ¦           instrumentation.cpython-313.pyc
+¦   ¦       ¦   ¦           interfaces.cpython-313.pyc
+¦   ¦       ¦   ¦           loading.cpython-313.pyc
+¦   ¦       ¦   ¦           mapped_collection.cpython-313.pyc
+¦   ¦       ¦   ¦           mapper.cpython-313.pyc
+¦   ¦       ¦   ¦           path_registry.cpython-313.pyc
+¦   ¦       ¦   ¦           persistence.cpython-313.pyc
+¦   ¦       ¦   ¦           properties.cpython-313.pyc
+¦   ¦       ¦   ¦           query.cpython-313.pyc
+¦   ¦       ¦   ¦           relationships.cpython-313.pyc
+¦   ¦       ¦   ¦           scoping.cpython-313.pyc
+¦   ¦       ¦   ¦           session.cpython-313.pyc
+¦   ¦       ¦   ¦           state.cpython-313.pyc
+¦   ¦       ¦   ¦           state_changes.cpython-313.pyc
+¦   ¦       ¦   ¦           strategies.cpython-313.pyc
+¦   ¦       ¦   ¦           strategy_options.cpython-313.pyc
+¦   ¦       ¦   ¦           sync.cpython-313.pyc
+¦   ¦       ¦   ¦           unitofwork.cpython-313.pyc
+¦   ¦       ¦   ¦           util.cpython-313.pyc
+¦   ¦       ¦   ¦           writeonly.cpython-313.pyc
+¦   ¦       ¦   ¦           _orm_constructors.cpython-313.pyc
+¦   ¦       ¦   ¦           _typing.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---pool
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   events.py
+¦   ¦       ¦   ¦   ¦   impl.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           events.cpython-313.pyc
+¦   ¦       ¦   ¦           impl.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---sql
+¦   ¦       ¦   ¦   ¦   annotation.py
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   cache_key.py
+¦   ¦       ¦   ¦   ¦   coercions.py
+¦   ¦       ¦   ¦   ¦   compiler.py
+¦   ¦       ¦   ¦   ¦   crud.py
+¦   ¦       ¦   ¦   ¦   ddl.py
+¦   ¦       ¦   ¦   ¦   default_comparator.py
+¦   ¦       ¦   ¦   ¦   dml.py
+¦   ¦       ¦   ¦   ¦   elements.py
+¦   ¦       ¦   ¦   ¦   events.py
+¦   ¦       ¦   ¦   ¦   expression.py
+¦   ¦       ¦   ¦   ¦   functions.py
+¦   ¦       ¦   ¦   ¦   lambdas.py
+¦   ¦       ¦   ¦   ¦   naming.py
+¦   ¦       ¦   ¦   ¦   operators.py
+¦   ¦       ¦   ¦   ¦   roles.py
+¦   ¦       ¦   ¦   ¦   schema.py
+¦   ¦       ¦   ¦   ¦   selectable.py
+¦   ¦       ¦   ¦   ¦   sqltypes.py
+¦   ¦       ¦   ¦   ¦   traversals.py
+¦   ¦       ¦   ¦   ¦   type_api.py
+¦   ¦       ¦   ¦   ¦   util.py
+¦   ¦       ¦   ¦   ¦   visitors.py
+¦   ¦       ¦   ¦   ¦   _dml_constructors.py
+¦   ¦       ¦   ¦   ¦   _elements_constructors.py
+¦   ¦       ¦   ¦   ¦   _orm_types.py
+¦   ¦       ¦   ¦   ¦   _py_util.py
+¦   ¦       ¦   ¦   ¦   _selectable_constructors.py
+¦   ¦       ¦   ¦   ¦   _typing.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           annotation.cpython-313.pyc
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           cache_key.cpython-313.pyc
+¦   ¦       ¦   ¦           coercions.cpython-313.pyc
+¦   ¦       ¦   ¦           compiler.cpython-313.pyc
+¦   ¦       ¦   ¦           crud.cpython-313.pyc
+¦   ¦       ¦   ¦           ddl.cpython-313.pyc
+¦   ¦       ¦   ¦           default_comparator.cpython-313.pyc
+¦   ¦       ¦   ¦           dml.cpython-313.pyc
+¦   ¦       ¦   ¦           elements.cpython-313.pyc
+¦   ¦       ¦   ¦           events.cpython-313.pyc
+¦   ¦       ¦   ¦           expression.cpython-313.pyc
+¦   ¦       ¦   ¦           functions.cpython-313.pyc
+¦   ¦       ¦   ¦           lambdas.cpython-313.pyc
+¦   ¦       ¦   ¦           naming.cpython-313.pyc
+¦   ¦       ¦   ¦           operators.cpython-313.pyc
+¦   ¦       ¦   ¦           roles.cpython-313.pyc
+¦   ¦       ¦   ¦           schema.cpython-313.pyc
+¦   ¦       ¦   ¦           selectable.cpython-313.pyc
+¦   ¦       ¦   ¦           sqltypes.cpython-313.pyc
+¦   ¦       ¦   ¦           traversals.cpython-313.pyc
+¦   ¦       ¦   ¦           type_api.cpython-313.pyc
+¦   ¦       ¦   ¦           util.cpython-313.pyc
+¦   ¦       ¦   ¦           visitors.cpython-313.pyc
+¦   ¦       ¦   ¦           _dml_constructors.cpython-313.pyc
+¦   ¦       ¦   ¦           _elements_constructors.cpython-313.pyc
+¦   ¦       ¦   ¦           _orm_types.cpython-313.pyc
+¦   ¦       ¦   ¦           _selectable_constructors.cpython-313.pyc
+¦   ¦       ¦   ¦           _typing.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---testing
+¦   ¦       ¦   ¦   ¦   assertions.py
+¦   ¦       ¦   ¦   ¦   assertsql.py
+¦   ¦       ¦   ¦   ¦   asyncio.py
+¦   ¦       ¦   ¦   ¦   config.py
+¦   ¦       ¦   ¦   ¦   engines.py
+¦   ¦       ¦   ¦   ¦   entities.py
+¦   ¦       ¦   ¦   ¦   exclusions.py
+¦   ¦       ¦   ¦   ¦   pickleable.py
+¦   ¦       ¦   ¦   ¦   profiling.py
+¦   ¦       ¦   ¦   ¦   provision.py
+¦   ¦       ¦   ¦   ¦   requirements.py
+¦   ¦       ¦   ¦   ¦   schema.py
+¦   ¦       ¦   ¦   ¦   util.py
+¦   ¦       ¦   ¦   ¦   warnings.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---fixtures
+¦   ¦       ¦   ¦   ¦       base.py
+¦   ¦       ¦   ¦   ¦       mypy.py
+¦   ¦       ¦   ¦   ¦       orm.py
+¦   ¦       ¦   ¦   ¦       sql.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---plugin
+¦   ¦       ¦   ¦   ¦       bootstrap.py
+¦   ¦       ¦   ¦   ¦       plugin_base.py
+¦   ¦       ¦   ¦   ¦       pytestplugin.py
+¦   ¦       ¦   ¦   ¦       __init__.py
+¦   ¦       ¦   ¦   ¦       
+¦   ¦       ¦   ¦   +---suite
+¦   ¦       ¦   ¦           test_cte.py
+¦   ¦       ¦   ¦           test_ddl.py
+¦   ¦       ¦   ¦           test_deprecations.py
+¦   ¦       ¦   ¦           test_dialect.py
+¦   ¦       ¦   ¦           test_insert.py
+¦   ¦       ¦   ¦           test_reflection.py
+¦   ¦       ¦   ¦           test_results.py
+¦   ¦       ¦   ¦           test_rowcount.py
+¦   ¦       ¦   ¦           test_select.py
+¦   ¦       ¦   ¦           test_sequence.py
+¦   ¦       ¦   ¦           test_types.py
+¦   ¦       ¦   ¦           test_unicode_ddl.py
+¦   ¦       ¦   ¦           test_update_delete.py
+¦   ¦       ¦   ¦           __init__.py
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---util
+¦   ¦       ¦   ¦   ¦   compat.py
+¦   ¦       ¦   ¦   ¦   concurrency.py
+¦   ¦       ¦   ¦   ¦   deprecations.py
+¦   ¦       ¦   ¦   ¦   langhelpers.py
+¦   ¦       ¦   ¦   ¦   preloaded.py
+¦   ¦       ¦   ¦   ¦   queue.py
+¦   ¦       ¦   ¦   ¦   tool_support.py
+¦   ¦       ¦   ¦   ¦   topological.py
+¦   ¦       ¦   ¦   ¦   typing.py
+¦   ¦       ¦   ¦   ¦   _collections.py
+¦   ¦       ¦   ¦   ¦   _concurrency_py3k.py
+¦   ¦       ¦   ¦   ¦   _has_cy.py
+¦   ¦       ¦   ¦   ¦   _py_collections.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           compat.cpython-313.pyc
+¦   ¦       ¦   ¦           concurrency.cpython-313.pyc
+¦   ¦       ¦   ¦           deprecations.cpython-313.pyc
+¦   ¦       ¦   ¦           langhelpers.cpython-313.pyc
+¦   ¦       ¦   ¦           preloaded.cpython-313.pyc
+¦   ¦       ¦   ¦           queue.cpython-313.pyc
+¦   ¦       ¦   ¦           topological.cpython-313.pyc
+¦   ¦       ¦   ¦           typing.cpython-313.pyc
+¦   ¦       ¦   ¦           _collections.cpython-313.pyc
+¦   ¦       ¦   ¦           _concurrency_py3k.cpython-313.pyc
+¦   ¦       ¦   ¦           _has_cy.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           exc.cpython-313.pyc
+¦   ¦       ¦           inspection.cpython-313.pyc
+¦   ¦       ¦           log.cpython-313.pyc
+¦   ¦       ¦           schema.cpython-313.pyc
+¦   ¦       ¦           types.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---sqlalchemy-2.0.51.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---starlette
+¦   ¦       ¦   ¦   applications.py
+¦   ¦       ¦   ¦   authentication.py
+¦   ¦       ¦   ¦   background.py
+¦   ¦       ¦   ¦   concurrency.py
+¦   ¦       ¦   ¦   config.py
+¦   ¦       ¦   ¦   convertors.py
+¦   ¦       ¦   ¦   datastructures.py
+¦   ¦       ¦   ¦   endpoints.py
+¦   ¦       ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   formparsers.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   requests.py
+¦   ¦       ¦   ¦   responses.py
+¦   ¦       ¦   ¦   routing.py
+¦   ¦       ¦   ¦   schemas.py
+¦   ¦       ¦   ¦   staticfiles.py
+¦   ¦       ¦   ¦   status.py
+¦   ¦       ¦   ¦   templating.py
+¦   ¦       ¦   ¦   testclient.py
+¦   ¦       ¦   ¦   types.py
+¦   ¦       ¦   ¦   websockets.py
+¦   ¦       ¦   ¦   _exception_handler.py
+¦   ¦       ¦   ¦   _utils.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---middleware
+¦   ¦       ¦   ¦   ¦   authentication.py
+¦   ¦       ¦   ¦   ¦   base.py
+¦   ¦       ¦   ¦   ¦   cors.py
+¦   ¦       ¦   ¦   ¦   errors.py
+¦   ¦       ¦   ¦   ¦   exceptions.py
+¦   ¦       ¦   ¦   ¦   gzip.py
+¦   ¦       ¦   ¦   ¦   httpsredirect.py
+¦   ¦       ¦   ¦   ¦   sessions.py
+¦   ¦       ¦   ¦   ¦   trustedhost.py
+¦   ¦       ¦   ¦   ¦   wsgi.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           base.cpython-313.pyc
+¦   ¦       ¦   ¦           errors.cpython-313.pyc
+¦   ¦       ¦   ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           applications.cpython-313.pyc
+¦   ¦       ¦           background.cpython-313.pyc
+¦   ¦       ¦           concurrency.cpython-313.pyc
+¦   ¦       ¦           convertors.cpython-313.pyc
+¦   ¦       ¦           datastructures.cpython-313.pyc
+¦   ¦       ¦           exceptions.cpython-313.pyc
+¦   ¦       ¦           formparsers.cpython-313.pyc
+¦   ¦       ¦           requests.cpython-313.pyc
+¦   ¦       ¦           responses.cpython-313.pyc
+¦   ¦       ¦           routing.cpython-313.pyc
+¦   ¦       ¦           staticfiles.cpython-313.pyc
+¦   ¦       ¦           status.cpython-313.pyc
+¦   ¦       ¦           types.cpython-313.pyc
+¦   ¦       ¦           websockets.cpython-313.pyc
+¦   ¦       ¦           _exception_handler.cpython-313.pyc
+¦   ¦       ¦           _utils.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---starlette-1.3.1.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.md
+¦   ¦       ¦           
+¦   ¦       +---typing_extensions-4.16.0.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---typing_inspection
+¦   ¦       ¦   ¦   introspection.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   typing_objects.py
+¦   ¦       ¦   ¦   typing_objects.pyi
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           introspection.cpython-313.pyc
+¦   ¦       ¦           typing_objects.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---typing_inspection-0.4.2.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE
+¦   ¦       ¦           
+¦   ¦       +---tzdata
+¦   ¦       ¦   ¦   zones
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---zoneinfo
+¦   ¦       ¦       ¦   CET
+¦   ¦       ¦       ¦   CST6CDT
+¦   ¦       ¦       ¦   Cuba
+¦   ¦       ¦       ¦   EET
+¦   ¦       ¦       ¦   Egypt
+¦   ¦       ¦       ¦   Eire
+¦   ¦       ¦       ¦   EST
+¦   ¦       ¦       ¦   EST5EDT
+¦   ¦       ¦       ¦   Factory
+¦   ¦       ¦       ¦   GB
+¦   ¦       ¦       ¦   GB-Eire
+¦   ¦       ¦       ¦   GMT
+¦   ¦       ¦       ¦   GMT+0
+¦   ¦       ¦       ¦   GMT-0
+¦   ¦       ¦       ¦   GMT0
+¦   ¦       ¦       ¦   Greenwich
+¦   ¦       ¦       ¦   Hongkong
+¦   ¦       ¦       ¦   HST
+¦   ¦       ¦       ¦   Iceland
+¦   ¦       ¦       ¦   Iran
+¦   ¦       ¦       ¦   iso3166.tab
+¦   ¦       ¦       ¦   Israel
+¦   ¦       ¦       ¦   Jamaica
+¦   ¦       ¦       ¦   Japan
+¦   ¦       ¦       ¦   Kwajalein
+¦   ¦       ¦       ¦   leapseconds
+¦   ¦       ¦       ¦   Libya
+¦   ¦       ¦       ¦   MET
+¦   ¦       ¦       ¦   MST
+¦   ¦       ¦       ¦   MST7MDT
+¦   ¦       ¦       ¦   Navajo
+¦   ¦       ¦       ¦   NZ
+¦   ¦       ¦       ¦   NZ-CHAT
+¦   ¦       ¦       ¦   Poland
+¦   ¦       ¦       ¦   Portugal
+¦   ¦       ¦       ¦   PRC
+¦   ¦       ¦       ¦   PST8PDT
+¦   ¦       ¦       ¦   ROC
+¦   ¦       ¦       ¦   ROK
+¦   ¦       ¦       ¦   Singapore
+¦   ¦       ¦       ¦   Turkey
+¦   ¦       ¦       ¦   tzdata.zi
+¦   ¦       ¦       ¦   UCT
+¦   ¦       ¦       ¦   Universal
+¦   ¦       ¦       ¦   UTC
+¦   ¦       ¦       ¦   W-SU
+¦   ¦       ¦       ¦   WET
+¦   ¦       ¦       ¦   zone.tab
+¦   ¦       ¦       ¦   zone1970.tab
+¦   ¦       ¦       ¦   zonenow.tab
+¦   ¦       ¦       ¦   Zulu
+¦   ¦       ¦       ¦   __init__.py
+¦   ¦       ¦       ¦   
+¦   ¦       ¦       +---Africa
+¦   ¦       ¦       ¦       Abidjan
+¦   ¦       ¦       ¦       Accra
+¦   ¦       ¦       ¦       Addis_Ababa
+¦   ¦       ¦       ¦       Algiers
+¦   ¦       ¦       ¦       Asmara
+¦   ¦       ¦       ¦       Asmera
+¦   ¦       ¦       ¦       Bamako
+¦   ¦       ¦       ¦       Bangui
+¦   ¦       ¦       ¦       Banjul
+¦   ¦       ¦       ¦       Bissau
+¦   ¦       ¦       ¦       Blantyre
+¦   ¦       ¦       ¦       Brazzaville
+¦   ¦       ¦       ¦       Bujumbura
+¦   ¦       ¦       ¦       Cairo
+¦   ¦       ¦       ¦       Casablanca
+¦   ¦       ¦       ¦       Ceuta
+¦   ¦       ¦       ¦       Conakry
+¦   ¦       ¦       ¦       Dakar
+¦   ¦       ¦       ¦       Dar_es_Salaam
+¦   ¦       ¦       ¦       Djibouti
+¦   ¦       ¦       ¦       Douala
+¦   ¦       ¦       ¦       El_Aaiun
+¦   ¦       ¦       ¦       Freetown
+¦   ¦       ¦       ¦       Gaborone
+¦   ¦       ¦       ¦       Harare
+¦   ¦       ¦       ¦       Johannesburg
+¦   ¦       ¦       ¦       Juba
+¦   ¦       ¦       ¦       Kampala
+¦   ¦       ¦       ¦       Khartoum
+¦   ¦       ¦       ¦       Kigali
+¦   ¦       ¦       ¦       Kinshasa
+¦   ¦       ¦       ¦       Lagos
+¦   ¦       ¦       ¦       Libreville
+¦   ¦       ¦       ¦       Lome
+¦   ¦       ¦       ¦       Luanda
+¦   ¦       ¦       ¦       Lubumbashi
+¦   ¦       ¦       ¦       Lusaka
+¦   ¦       ¦       ¦       Malabo
+¦   ¦       ¦       ¦       Maputo
+¦   ¦       ¦       ¦       Maseru
+¦   ¦       ¦       ¦       Mbabane
+¦   ¦       ¦       ¦       Mogadishu
+¦   ¦       ¦       ¦       Monrovia
+¦   ¦       ¦       ¦       Nairobi
+¦   ¦       ¦       ¦       Ndjamena
+¦   ¦       ¦       ¦       Niamey
+¦   ¦       ¦       ¦       Nouakchott
+¦   ¦       ¦       ¦       Ouagadougou
+¦   ¦       ¦       ¦       Porto-Novo
+¦   ¦       ¦       ¦       Sao_Tome
+¦   ¦       ¦       ¦       Timbuktu
+¦   ¦       ¦       ¦       Tripoli
+¦   ¦       ¦       ¦       Tunis
+¦   ¦       ¦       ¦       Windhoek
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---America
+¦   ¦       ¦       ¦   ¦   Adak
+¦   ¦       ¦       ¦   ¦   Anchorage
+¦   ¦       ¦       ¦   ¦   Anguilla
+¦   ¦       ¦       ¦   ¦   Antigua
+¦   ¦       ¦       ¦   ¦   Araguaina
+¦   ¦       ¦       ¦   ¦   Aruba
+¦   ¦       ¦       ¦   ¦   Asuncion
+¦   ¦       ¦       ¦   ¦   Atikokan
+¦   ¦       ¦       ¦   ¦   Atka
+¦   ¦       ¦       ¦   ¦   Bahia
+¦   ¦       ¦       ¦   ¦   Bahia_Banderas
+¦   ¦       ¦       ¦   ¦   Barbados
+¦   ¦       ¦       ¦   ¦   Belem
+¦   ¦       ¦       ¦   ¦   Belize
+¦   ¦       ¦       ¦   ¦   Blanc-Sablon
+¦   ¦       ¦       ¦   ¦   Boa_Vista
+¦   ¦       ¦       ¦   ¦   Bogota
+¦   ¦       ¦       ¦   ¦   Boise
+¦   ¦       ¦       ¦   ¦   Buenos_Aires
+¦   ¦       ¦       ¦   ¦   Cambridge_Bay
+¦   ¦       ¦       ¦   ¦   Campo_Grande
+¦   ¦       ¦       ¦   ¦   Cancun
+¦   ¦       ¦       ¦   ¦   Caracas
+¦   ¦       ¦       ¦   ¦   Catamarca
+¦   ¦       ¦       ¦   ¦   Cayenne
+¦   ¦       ¦       ¦   ¦   Cayman
+¦   ¦       ¦       ¦   ¦   Chicago
+¦   ¦       ¦       ¦   ¦   Chihuahua
+¦   ¦       ¦       ¦   ¦   Ciudad_Juarez
+¦   ¦       ¦       ¦   ¦   Coral_Harbour
+¦   ¦       ¦       ¦   ¦   Cordoba
+¦   ¦       ¦       ¦   ¦   Costa_Rica
+¦   ¦       ¦       ¦   ¦   Coyhaique
+¦   ¦       ¦       ¦   ¦   Creston
+¦   ¦       ¦       ¦   ¦   Cuiaba
+¦   ¦       ¦       ¦   ¦   Curacao
+¦   ¦       ¦       ¦   ¦   Danmarkshavn
+¦   ¦       ¦       ¦   ¦   Dawson
+¦   ¦       ¦       ¦   ¦   Dawson_Creek
+¦   ¦       ¦       ¦   ¦   Denver
+¦   ¦       ¦       ¦   ¦   Detroit
+¦   ¦       ¦       ¦   ¦   Dominica
+¦   ¦       ¦       ¦   ¦   Edmonton
+¦   ¦       ¦       ¦   ¦   Eirunepe
+¦   ¦       ¦       ¦   ¦   El_Salvador
+¦   ¦       ¦       ¦   ¦   Ensenada
+¦   ¦       ¦       ¦   ¦   Fortaleza
+¦   ¦       ¦       ¦   ¦   Fort_Nelson
+¦   ¦       ¦       ¦   ¦   Fort_Wayne
+¦   ¦       ¦       ¦   ¦   Glace_Bay
+¦   ¦       ¦       ¦   ¦   Godthab
+¦   ¦       ¦       ¦   ¦   Goose_Bay
+¦   ¦       ¦       ¦   ¦   Grand_Turk
+¦   ¦       ¦       ¦   ¦   Grenada
+¦   ¦       ¦       ¦   ¦   Guadeloupe
+¦   ¦       ¦       ¦   ¦   Guatemala
+¦   ¦       ¦       ¦   ¦   Guayaquil
+¦   ¦       ¦       ¦   ¦   Guyana
+¦   ¦       ¦       ¦   ¦   Halifax
+¦   ¦       ¦       ¦   ¦   Havana
+¦   ¦       ¦       ¦   ¦   Hermosillo
+¦   ¦       ¦       ¦   ¦   Indianapolis
+¦   ¦       ¦       ¦   ¦   Inuvik
+¦   ¦       ¦       ¦   ¦   Iqaluit
+¦   ¦       ¦       ¦   ¦   Jamaica
+¦   ¦       ¦       ¦   ¦   Jujuy
+¦   ¦       ¦       ¦   ¦   Juneau
+¦   ¦       ¦       ¦   ¦   Knox_IN
+¦   ¦       ¦       ¦   ¦   Kralendijk
+¦   ¦       ¦       ¦   ¦   La_Paz
+¦   ¦       ¦       ¦   ¦   Lima
+¦   ¦       ¦       ¦   ¦   Los_Angeles
+¦   ¦       ¦       ¦   ¦   Louisville
+¦   ¦       ¦       ¦   ¦   Lower_Princes
+¦   ¦       ¦       ¦   ¦   Maceio
+¦   ¦       ¦       ¦   ¦   Managua
+¦   ¦       ¦       ¦   ¦   Manaus
+¦   ¦       ¦       ¦   ¦   Marigot
+¦   ¦       ¦       ¦   ¦   Martinique
+¦   ¦       ¦       ¦   ¦   Matamoros
+¦   ¦       ¦       ¦   ¦   Mazatlan
+¦   ¦       ¦       ¦   ¦   Mendoza
+¦   ¦       ¦       ¦   ¦   Menominee
+¦   ¦       ¦       ¦   ¦   Merida
+¦   ¦       ¦       ¦   ¦   Metlakatla
+¦   ¦       ¦       ¦   ¦   Mexico_City
+¦   ¦       ¦       ¦   ¦   Miquelon
+¦   ¦       ¦       ¦   ¦   Moncton
+¦   ¦       ¦       ¦   ¦   Monterrey
+¦   ¦       ¦       ¦   ¦   Montevideo
+¦   ¦       ¦       ¦   ¦   Montreal
+¦   ¦       ¦       ¦   ¦   Montserrat
+¦   ¦       ¦       ¦   ¦   Nassau
+¦   ¦       ¦       ¦   ¦   New_York
+¦   ¦       ¦       ¦   ¦   Nipigon
+¦   ¦       ¦       ¦   ¦   Nome
+¦   ¦       ¦       ¦   ¦   Noronha
+¦   ¦       ¦       ¦   ¦   Nuuk
+¦   ¦       ¦       ¦   ¦   Ojinaga
+¦   ¦       ¦       ¦   ¦   Panama
+¦   ¦       ¦       ¦   ¦   Pangnirtung
+¦   ¦       ¦       ¦   ¦   Paramaribo
+¦   ¦       ¦       ¦   ¦   Phoenix
+¦   ¦       ¦       ¦   ¦   Port-au-Prince
+¦   ¦       ¦       ¦   ¦   Porto_Acre
+¦   ¦       ¦       ¦   ¦   Porto_Velho
+¦   ¦       ¦       ¦   ¦   Port_of_Spain
+¦   ¦       ¦       ¦   ¦   Puerto_Rico
+¦   ¦       ¦       ¦   ¦   Punta_Arenas
+¦   ¦       ¦       ¦   ¦   Rainy_River
+¦   ¦       ¦       ¦   ¦   Rankin_Inlet
+¦   ¦       ¦       ¦   ¦   Recife
+¦   ¦       ¦       ¦   ¦   Regina
+¦   ¦       ¦       ¦   ¦   Resolute
+¦   ¦       ¦       ¦   ¦   Rio_Branco
+¦   ¦       ¦       ¦   ¦   Rosario
+¦   ¦       ¦       ¦   ¦   Santarem
+¦   ¦       ¦       ¦   ¦   Santa_Isabel
+¦   ¦       ¦       ¦   ¦   Santiago
+¦   ¦       ¦       ¦   ¦   Santo_Domingo
+¦   ¦       ¦       ¦   ¦   Sao_Paulo
+¦   ¦       ¦       ¦   ¦   Scoresbysund
+¦   ¦       ¦       ¦   ¦   Shiprock
+¦   ¦       ¦       ¦   ¦   Sitka
+¦   ¦       ¦       ¦   ¦   St_Barthelemy
+¦   ¦       ¦       ¦   ¦   St_Johns
+¦   ¦       ¦       ¦   ¦   St_Kitts
+¦   ¦       ¦       ¦   ¦   St_Lucia
+¦   ¦       ¦       ¦   ¦   St_Thomas
+¦   ¦       ¦       ¦   ¦   St_Vincent
+¦   ¦       ¦       ¦   ¦   Swift_Current
+¦   ¦       ¦       ¦   ¦   Tegucigalpa
+¦   ¦       ¦       ¦   ¦   Thule
+¦   ¦       ¦       ¦   ¦   Thunder_Bay
+¦   ¦       ¦       ¦   ¦   Tijuana
+¦   ¦       ¦       ¦   ¦   Toronto
+¦   ¦       ¦       ¦   ¦   Tortola
+¦   ¦       ¦       ¦   ¦   Vancouver
+¦   ¦       ¦       ¦   ¦   Virgin
+¦   ¦       ¦       ¦   ¦   Whitehorse
+¦   ¦       ¦       ¦   ¦   Winnipeg
+¦   ¦       ¦       ¦   ¦   Yakutat
+¦   ¦       ¦       ¦   ¦   Yellowknife
+¦   ¦       ¦       ¦   ¦   __init__.py
+¦   ¦       ¦       ¦   ¦   
+¦   ¦       ¦       ¦   +---Argentina
+¦   ¦       ¦       ¦   ¦       Buenos_Aires
+¦   ¦       ¦       ¦   ¦       Catamarca
+¦   ¦       ¦       ¦   ¦       ComodRivadavia
+¦   ¦       ¦       ¦   ¦       Cordoba
+¦   ¦       ¦       ¦   ¦       Jujuy
+¦   ¦       ¦       ¦   ¦       La_Rioja
+¦   ¦       ¦       ¦   ¦       Mendoza
+¦   ¦       ¦       ¦   ¦       Rio_Gallegos
+¦   ¦       ¦       ¦   ¦       Salta
+¦   ¦       ¦       ¦   ¦       San_Juan
+¦   ¦       ¦       ¦   ¦       San_Luis
+¦   ¦       ¦       ¦   ¦       Tucuman
+¦   ¦       ¦       ¦   ¦       Ushuaia
+¦   ¦       ¦       ¦   ¦       __init__.py
+¦   ¦       ¦       ¦   ¦       
+¦   ¦       ¦       ¦   +---Indiana
+¦   ¦       ¦       ¦   ¦       Indianapolis
+¦   ¦       ¦       ¦   ¦       Knox
+¦   ¦       ¦       ¦   ¦       Marengo
+¦   ¦       ¦       ¦   ¦       Petersburg
+¦   ¦       ¦       ¦   ¦       Tell_City
+¦   ¦       ¦       ¦   ¦       Vevay
+¦   ¦       ¦       ¦   ¦       Vincennes
+¦   ¦       ¦       ¦   ¦       Winamac
+¦   ¦       ¦       ¦   ¦       __init__.py
+¦   ¦       ¦       ¦   ¦       
+¦   ¦       ¦       ¦   +---Kentucky
+¦   ¦       ¦       ¦   ¦       Louisville
+¦   ¦       ¦       ¦   ¦       Monticello
+¦   ¦       ¦       ¦   ¦       __init__.py
+¦   ¦       ¦       ¦   ¦       
+¦   ¦       ¦       ¦   +---North_Dakota
+¦   ¦       ¦       ¦           Beulah
+¦   ¦       ¦       ¦           Center
+¦   ¦       ¦       ¦           New_Salem
+¦   ¦       ¦       ¦           __init__.py
+¦   ¦       ¦       ¦           
+¦   ¦       ¦       +---Antarctica
+¦   ¦       ¦       ¦       Casey
+¦   ¦       ¦       ¦       Davis
+¦   ¦       ¦       ¦       DumontDUrville
+¦   ¦       ¦       ¦       Macquarie
+¦   ¦       ¦       ¦       Mawson
+¦   ¦       ¦       ¦       McMurdo
+¦   ¦       ¦       ¦       Palmer
+¦   ¦       ¦       ¦       Rothera
+¦   ¦       ¦       ¦       South_Pole
+¦   ¦       ¦       ¦       Syowa
+¦   ¦       ¦       ¦       Troll
+¦   ¦       ¦       ¦       Vostok
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Arctic
+¦   ¦       ¦       ¦       Longyearbyen
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Asia
+¦   ¦       ¦       ¦       Aden
+¦   ¦       ¦       ¦       Almaty
+¦   ¦       ¦       ¦       Amman
+¦   ¦       ¦       ¦       Anadyr
+¦   ¦       ¦       ¦       Aqtau
+¦   ¦       ¦       ¦       Aqtobe
+¦   ¦       ¦       ¦       Ashgabat
+¦   ¦       ¦       ¦       Ashkhabad
+¦   ¦       ¦       ¦       Atyrau
+¦   ¦       ¦       ¦       Baghdad
+¦   ¦       ¦       ¦       Bahrain
+¦   ¦       ¦       ¦       Baku
+¦   ¦       ¦       ¦       Bangkok
+¦   ¦       ¦       ¦       Barnaul
+¦   ¦       ¦       ¦       Beirut
+¦   ¦       ¦       ¦       Bishkek
+¦   ¦       ¦       ¦       Brunei
+¦   ¦       ¦       ¦       Calcutta
+¦   ¦       ¦       ¦       Chita
+¦   ¦       ¦       ¦       Choibalsan
+¦   ¦       ¦       ¦       Chongqing
+¦   ¦       ¦       ¦       Chungking
+¦   ¦       ¦       ¦       Colombo
+¦   ¦       ¦       ¦       Dacca
+¦   ¦       ¦       ¦       Damascus
+¦   ¦       ¦       ¦       Dhaka
+¦   ¦       ¦       ¦       Dili
+¦   ¦       ¦       ¦       Dubai
+¦   ¦       ¦       ¦       Dushanbe
+¦   ¦       ¦       ¦       Famagusta
+¦   ¦       ¦       ¦       Gaza
+¦   ¦       ¦       ¦       Harbin
+¦   ¦       ¦       ¦       Hebron
+¦   ¦       ¦       ¦       Hong_Kong
+¦   ¦       ¦       ¦       Hovd
+¦   ¦       ¦       ¦       Ho_Chi_Minh
+¦   ¦       ¦       ¦       Irkutsk
+¦   ¦       ¦       ¦       Istanbul
+¦   ¦       ¦       ¦       Jakarta
+¦   ¦       ¦       ¦       Jayapura
+¦   ¦       ¦       ¦       Jerusalem
+¦   ¦       ¦       ¦       Kabul
+¦   ¦       ¦       ¦       Kamchatka
+¦   ¦       ¦       ¦       Karachi
+¦   ¦       ¦       ¦       Kashgar
+¦   ¦       ¦       ¦       Kathmandu
+¦   ¦       ¦       ¦       Katmandu
+¦   ¦       ¦       ¦       Khandyga
+¦   ¦       ¦       ¦       Kolkata
+¦   ¦       ¦       ¦       Krasnoyarsk
+¦   ¦       ¦       ¦       Kuala_Lumpur
+¦   ¦       ¦       ¦       Kuching
+¦   ¦       ¦       ¦       Kuwait
+¦   ¦       ¦       ¦       Macao
+¦   ¦       ¦       ¦       Macau
+¦   ¦       ¦       ¦       Magadan
+¦   ¦       ¦       ¦       Makassar
+¦   ¦       ¦       ¦       Manila
+¦   ¦       ¦       ¦       Muscat
+¦   ¦       ¦       ¦       Nicosia
+¦   ¦       ¦       ¦       Novokuznetsk
+¦   ¦       ¦       ¦       Novosibirsk
+¦   ¦       ¦       ¦       Omsk
+¦   ¦       ¦       ¦       Oral
+¦   ¦       ¦       ¦       Phnom_Penh
+¦   ¦       ¦       ¦       Pontianak
+¦   ¦       ¦       ¦       Pyongyang
+¦   ¦       ¦       ¦       Qatar
+¦   ¦       ¦       ¦       Qostanay
+¦   ¦       ¦       ¦       Qyzylorda
+¦   ¦       ¦       ¦       Rangoon
+¦   ¦       ¦       ¦       Riyadh
+¦   ¦       ¦       ¦       Saigon
+¦   ¦       ¦       ¦       Sakhalin
+¦   ¦       ¦       ¦       Samarkand
+¦   ¦       ¦       ¦       Seoul
+¦   ¦       ¦       ¦       Shanghai
+¦   ¦       ¦       ¦       Singapore
+¦   ¦       ¦       ¦       Srednekolymsk
+¦   ¦       ¦       ¦       Taipei
+¦   ¦       ¦       ¦       Tashkent
+¦   ¦       ¦       ¦       Tbilisi
+¦   ¦       ¦       ¦       Tehran
+¦   ¦       ¦       ¦       Tel_Aviv
+¦   ¦       ¦       ¦       Thimbu
+¦   ¦       ¦       ¦       Thimphu
+¦   ¦       ¦       ¦       Tokyo
+¦   ¦       ¦       ¦       Tomsk
+¦   ¦       ¦       ¦       Ujung_Pandang
+¦   ¦       ¦       ¦       Ulaanbaatar
+¦   ¦       ¦       ¦       Ulan_Bator
+¦   ¦       ¦       ¦       Urumqi
+¦   ¦       ¦       ¦       Ust-Nera
+¦   ¦       ¦       ¦       Vientiane
+¦   ¦       ¦       ¦       Vladivostok
+¦   ¦       ¦       ¦       Yakutsk
+¦   ¦       ¦       ¦       Yangon
+¦   ¦       ¦       ¦       Yekaterinburg
+¦   ¦       ¦       ¦       Yerevan
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Atlantic
+¦   ¦       ¦       ¦       Azores
+¦   ¦       ¦       ¦       Bermuda
+¦   ¦       ¦       ¦       Canary
+¦   ¦       ¦       ¦       Cape_Verde
+¦   ¦       ¦       ¦       Faeroe
+¦   ¦       ¦       ¦       Faroe
+¦   ¦       ¦       ¦       Jan_Mayen
+¦   ¦       ¦       ¦       Madeira
+¦   ¦       ¦       ¦       Reykjavik
+¦   ¦       ¦       ¦       South_Georgia
+¦   ¦       ¦       ¦       Stanley
+¦   ¦       ¦       ¦       St_Helena
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Australia
+¦   ¦       ¦       ¦       ACT
+¦   ¦       ¦       ¦       Adelaide
+¦   ¦       ¦       ¦       Brisbane
+¦   ¦       ¦       ¦       Broken_Hill
+¦   ¦       ¦       ¦       Canberra
+¦   ¦       ¦       ¦       Currie
+¦   ¦       ¦       ¦       Darwin
+¦   ¦       ¦       ¦       Eucla
+¦   ¦       ¦       ¦       Hobart
+¦   ¦       ¦       ¦       LHI
+¦   ¦       ¦       ¦       Lindeman
+¦   ¦       ¦       ¦       Lord_Howe
+¦   ¦       ¦       ¦       Melbourne
+¦   ¦       ¦       ¦       North
+¦   ¦       ¦       ¦       NSW
+¦   ¦       ¦       ¦       Perth
+¦   ¦       ¦       ¦       Queensland
+¦   ¦       ¦       ¦       South
+¦   ¦       ¦       ¦       Sydney
+¦   ¦       ¦       ¦       Tasmania
+¦   ¦       ¦       ¦       Victoria
+¦   ¦       ¦       ¦       West
+¦   ¦       ¦       ¦       Yancowinna
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Brazil
+¦   ¦       ¦       ¦       Acre
+¦   ¦       ¦       ¦       DeNoronha
+¦   ¦       ¦       ¦       East
+¦   ¦       ¦       ¦       West
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Canada
+¦   ¦       ¦       ¦       Atlantic
+¦   ¦       ¦       ¦       Central
+¦   ¦       ¦       ¦       Eastern
+¦   ¦       ¦       ¦       Mountain
+¦   ¦       ¦       ¦       Newfoundland
+¦   ¦       ¦       ¦       Pacific
+¦   ¦       ¦       ¦       Saskatchewan
+¦   ¦       ¦       ¦       Yukon
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Chile
+¦   ¦       ¦       ¦       Continental
+¦   ¦       ¦       ¦       EasterIsland
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Etc
+¦   ¦       ¦       ¦       GMT
+¦   ¦       ¦       ¦       GMT+0
+¦   ¦       ¦       ¦       GMT+1
+¦   ¦       ¦       ¦       GMT+10
+¦   ¦       ¦       ¦       GMT+11
+¦   ¦       ¦       ¦       GMT+12
+¦   ¦       ¦       ¦       GMT+2
+¦   ¦       ¦       ¦       GMT+3
+¦   ¦       ¦       ¦       GMT+4
+¦   ¦       ¦       ¦       GMT+5
+¦   ¦       ¦       ¦       GMT+6
+¦   ¦       ¦       ¦       GMT+7
+¦   ¦       ¦       ¦       GMT+8
+¦   ¦       ¦       ¦       GMT+9
+¦   ¦       ¦       ¦       GMT-0
+¦   ¦       ¦       ¦       GMT-1
+¦   ¦       ¦       ¦       GMT-10
+¦   ¦       ¦       ¦       GMT-11
+¦   ¦       ¦       ¦       GMT-12
+¦   ¦       ¦       ¦       GMT-13
+¦   ¦       ¦       ¦       GMT-14
+¦   ¦       ¦       ¦       GMT-2
+¦   ¦       ¦       ¦       GMT-3
+¦   ¦       ¦       ¦       GMT-4
+¦   ¦       ¦       ¦       GMT-5
+¦   ¦       ¦       ¦       GMT-6
+¦   ¦       ¦       ¦       GMT-7
+¦   ¦       ¦       ¦       GMT-8
+¦   ¦       ¦       ¦       GMT-9
+¦   ¦       ¦       ¦       GMT0
+¦   ¦       ¦       ¦       Greenwich
+¦   ¦       ¦       ¦       UCT
+¦   ¦       ¦       ¦       Universal
+¦   ¦       ¦       ¦       UTC
+¦   ¦       ¦       ¦       Zulu
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Europe
+¦   ¦       ¦       ¦       Amsterdam
+¦   ¦       ¦       ¦       Andorra
+¦   ¦       ¦       ¦       Astrakhan
+¦   ¦       ¦       ¦       Athens
+¦   ¦       ¦       ¦       Belfast
+¦   ¦       ¦       ¦       Belgrade
+¦   ¦       ¦       ¦       Berlin
+¦   ¦       ¦       ¦       Bratislava
+¦   ¦       ¦       ¦       Brussels
+¦   ¦       ¦       ¦       Bucharest
+¦   ¦       ¦       ¦       Budapest
+¦   ¦       ¦       ¦       Busingen
+¦   ¦       ¦       ¦       Chisinau
+¦   ¦       ¦       ¦       Copenhagen
+¦   ¦       ¦       ¦       Dublin
+¦   ¦       ¦       ¦       Gibraltar
+¦   ¦       ¦       ¦       Guernsey
+¦   ¦       ¦       ¦       Helsinki
+¦   ¦       ¦       ¦       Isle_of_Man
+¦   ¦       ¦       ¦       Istanbul
+¦   ¦       ¦       ¦       Jersey
+¦   ¦       ¦       ¦       Kaliningrad
+¦   ¦       ¦       ¦       Kiev
+¦   ¦       ¦       ¦       Kirov
+¦   ¦       ¦       ¦       Kyiv
+¦   ¦       ¦       ¦       Lisbon
+¦   ¦       ¦       ¦       Ljubljana
+¦   ¦       ¦       ¦       London
+¦   ¦       ¦       ¦       Luxembourg
+¦   ¦       ¦       ¦       Madrid
+¦   ¦       ¦       ¦       Malta
+¦   ¦       ¦       ¦       Mariehamn
+¦   ¦       ¦       ¦       Minsk
+¦   ¦       ¦       ¦       Monaco
+¦   ¦       ¦       ¦       Moscow
+¦   ¦       ¦       ¦       Nicosia
+¦   ¦       ¦       ¦       Oslo
+¦   ¦       ¦       ¦       Paris
+¦   ¦       ¦       ¦       Podgorica
+¦   ¦       ¦       ¦       Prague
+¦   ¦       ¦       ¦       Riga
+¦   ¦       ¦       ¦       Rome
+¦   ¦       ¦       ¦       Samara
+¦   ¦       ¦       ¦       San_Marino
+¦   ¦       ¦       ¦       Sarajevo
+¦   ¦       ¦       ¦       Saratov
+¦   ¦       ¦       ¦       Simferopol
+¦   ¦       ¦       ¦       Skopje
+¦   ¦       ¦       ¦       Sofia
+¦   ¦       ¦       ¦       Stockholm
+¦   ¦       ¦       ¦       Tallinn
+¦   ¦       ¦       ¦       Tirane
+¦   ¦       ¦       ¦       Tiraspol
+¦   ¦       ¦       ¦       Ulyanovsk
+¦   ¦       ¦       ¦       Uzhgorod
+¦   ¦       ¦       ¦       Vaduz
+¦   ¦       ¦       ¦       Vatican
+¦   ¦       ¦       ¦       Vienna
+¦   ¦       ¦       ¦       Vilnius
+¦   ¦       ¦       ¦       Volgograd
+¦   ¦       ¦       ¦       Warsaw
+¦   ¦       ¦       ¦       Zagreb
+¦   ¦       ¦       ¦       Zaporozhye
+¦   ¦       ¦       ¦       Zurich
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Indian
+¦   ¦       ¦       ¦       Antananarivo
+¦   ¦       ¦       ¦       Chagos
+¦   ¦       ¦       ¦       Christmas
+¦   ¦       ¦       ¦       Cocos
+¦   ¦       ¦       ¦       Comoro
+¦   ¦       ¦       ¦       Kerguelen
+¦   ¦       ¦       ¦       Mahe
+¦   ¦       ¦       ¦       Maldives
+¦   ¦       ¦       ¦       Mauritius
+¦   ¦       ¦       ¦       Mayotte
+¦   ¦       ¦       ¦       Reunion
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Mexico
+¦   ¦       ¦       ¦       BajaNorte
+¦   ¦       ¦       ¦       BajaSur
+¦   ¦       ¦       ¦       General
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---Pacific
+¦   ¦       ¦       ¦       Apia
+¦   ¦       ¦       ¦       Auckland
+¦   ¦       ¦       ¦       Bougainville
+¦   ¦       ¦       ¦       Chatham
+¦   ¦       ¦       ¦       Chuuk
+¦   ¦       ¦       ¦       Easter
+¦   ¦       ¦       ¦       Efate
+¦   ¦       ¦       ¦       Enderbury
+¦   ¦       ¦       ¦       Fakaofo
+¦   ¦       ¦       ¦       Fiji
+¦   ¦       ¦       ¦       Funafuti
+¦   ¦       ¦       ¦       Galapagos
+¦   ¦       ¦       ¦       Gambier
+¦   ¦       ¦       ¦       Guadalcanal
+¦   ¦       ¦       ¦       Guam
+¦   ¦       ¦       ¦       Honolulu
+¦   ¦       ¦       ¦       Johnston
+¦   ¦       ¦       ¦       Kanton
+¦   ¦       ¦       ¦       Kiritimati
+¦   ¦       ¦       ¦       Kosrae
+¦   ¦       ¦       ¦       Kwajalein
+¦   ¦       ¦       ¦       Majuro
+¦   ¦       ¦       ¦       Marquesas
+¦   ¦       ¦       ¦       Midway
+¦   ¦       ¦       ¦       Nauru
+¦   ¦       ¦       ¦       Niue
+¦   ¦       ¦       ¦       Norfolk
+¦   ¦       ¦       ¦       Noumea
+¦   ¦       ¦       ¦       Pago_Pago
+¦   ¦       ¦       ¦       Palau
+¦   ¦       ¦       ¦       Pitcairn
+¦   ¦       ¦       ¦       Pohnpei
+¦   ¦       ¦       ¦       Ponape
+¦   ¦       ¦       ¦       Port_Moresby
+¦   ¦       ¦       ¦       Rarotonga
+¦   ¦       ¦       ¦       Saipan
+¦   ¦       ¦       ¦       Samoa
+¦   ¦       ¦       ¦       Tahiti
+¦   ¦       ¦       ¦       Tarawa
+¦   ¦       ¦       ¦       Tongatapu
+¦   ¦       ¦       ¦       Truk
+¦   ¦       ¦       ¦       Wake
+¦   ¦       ¦       ¦       Wallis
+¦   ¦       ¦       ¦       Yap
+¦   ¦       ¦       ¦       __init__.py
+¦   ¦       ¦       ¦       
+¦   ¦       ¦       +---US
+¦   ¦       ¦               Alaska
+¦   ¦       ¦               Aleutian
+¦   ¦       ¦               Arizona
+¦   ¦       ¦               Central
+¦   ¦       ¦               East-Indiana
+¦   ¦       ¦               Eastern
+¦   ¦       ¦               Hawaii
+¦   ¦       ¦               Indiana-Starke
+¦   ¦       ¦               Michigan
+¦   ¦       ¦               Mountain
+¦   ¦       ¦               Pacific
+¦   ¦       ¦               Samoa
+¦   ¦       ¦               __init__.py
+¦   ¦       ¦               
+¦   ¦       +---tzdata-2026.3.dist-info
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   top_level.txt
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦       ¦   LICENSE
+¦   ¦       ¦       ¦   
+¦   ¦       ¦       +---licenses
+¦   ¦       ¦               LICENSE_APACHE
+¦   ¦       ¦               
+¦   ¦       +---uvicorn
+¦   ¦       ¦   ¦   config.py
+¦   ¦       ¦   ¦   importer.py
+¦   ¦       ¦   ¦   logging.py
+¦   ¦       ¦   ¦   main.py
+¦   ¦       ¦   ¦   py.typed
+¦   ¦       ¦   ¦   server.py
+¦   ¦       ¦   ¦   workers.py
+¦   ¦       ¦   ¦   _ansi.py
+¦   ¦       ¦   ¦   _compat.py
+¦   ¦       ¦   ¦   _subprocess.py
+¦   ¦       ¦   ¦   _types.py
+¦   ¦       ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   __main__.py
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---lifespan
+¦   ¦       ¦   ¦   ¦   off.py
+¦   ¦       ¦   ¦   ¦   on.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           on.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---loops
+¦   ¦       ¦   ¦   ¦   asyncio.py
+¦   ¦       ¦   ¦   ¦   auto.py
+¦   ¦       ¦   ¦   ¦   uvloop.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           asyncio.cpython-313.pyc
+¦   ¦       ¦   ¦           auto.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---middleware
+¦   ¦       ¦   ¦   ¦   asgi2.py
+¦   ¦       ¦   ¦   ¦   message_logger.py
+¦   ¦       ¦   ¦   ¦   proxy_headers.py
+¦   ¦       ¦   ¦   ¦   wsgi.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           asgi2.cpython-313.pyc
+¦   ¦       ¦   ¦           message_logger.cpython-313.pyc
+¦   ¦       ¦   ¦           proxy_headers.cpython-313.pyc
+¦   ¦       ¦   ¦           wsgi.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---protocols
+¦   ¦       ¦   ¦   ¦   utils.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---http
+¦   ¦       ¦   ¦   ¦   ¦   auto.py
+¦   ¦       ¦   ¦   ¦   ¦   flow_control.py
+¦   ¦       ¦   ¦   ¦   ¦   h11_impl.py
+¦   ¦       ¦   ¦   ¦   ¦   httptools_impl.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           auto.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           flow_control.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           h11_impl.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---websockets
+¦   ¦       ¦   ¦   ¦   ¦   auto.py
+¦   ¦       ¦   ¦   ¦   ¦   websockets_impl.py
+¦   ¦       ¦   ¦   ¦   ¦   websockets_sansio_impl.py
+¦   ¦       ¦   ¦   ¦   ¦   wsproto_impl.py
+¦   ¦       ¦   ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   ¦   
+¦   ¦       ¦   ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦   ¦           auto.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦   ¦           
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           utils.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---supervisors
+¦   ¦       ¦   ¦   ¦   basereload.py
+¦   ¦       ¦   ¦   ¦   multiprocess.py
+¦   ¦       ¦   ¦   ¦   statreload.py
+¦   ¦       ¦   ¦   ¦   watchfilesreload.py
+¦   ¦       ¦   ¦   ¦   __init__.py
+¦   ¦       ¦   ¦   ¦   
+¦   ¦       ¦   ¦   +---__pycache__
+¦   ¦       ¦   ¦           basereload.cpython-313.pyc
+¦   ¦       ¦   ¦           multiprocess.cpython-313.pyc
+¦   ¦       ¦   ¦           statreload.cpython-313.pyc
+¦   ¦       ¦   ¦           watchfilesreload.cpython-313.pyc
+¦   ¦       ¦   ¦           __init__.cpython-313.pyc
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---__pycache__
+¦   ¦       ¦           config.cpython-313.pyc
+¦   ¦       ¦           importer.cpython-313.pyc
+¦   ¦       ¦           logging.cpython-313.pyc
+¦   ¦       ¦           main.cpython-313.pyc
+¦   ¦       ¦           server.cpython-313.pyc
+¦   ¦       ¦           _ansi.cpython-313.pyc
+¦   ¦       ¦           _compat.cpython-313.pyc
+¦   ¦       ¦           _subprocess.cpython-313.pyc
+¦   ¦       ¦           _types.cpython-313.pyc
+¦   ¦       ¦           __init__.cpython-313.pyc
+¦   ¦       ¦           
+¦   ¦       +---uvicorn-0.51.0.dist-info
+¦   ¦       ¦   ¦   entry_points.txt
+¦   ¦       ¦   ¦   INSTALLER
+¦   ¦       ¦   ¦   METADATA
+¦   ¦       ¦   ¦   RECORD
+¦   ¦       ¦   ¦   REQUESTED
+¦   ¦       ¦   ¦   WHEEL
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---licenses
+¦   ¦       ¦           LICENSE.md
+¦   ¦       ¦           
+¦   ¦       +---__pycache__
+¦   ¦               typing_extensions.cpython-313.pyc
+¦   ¦               _virtualenv.cpython-313.pyc
+¦   ¦               
+¦   +---Scripts
+¦           activate
+¦           activate.bat
+¦           activate.csh
+¦           activate.fish
+¦           activate.nu
+¦           activate.ps1
+¦           activate_this.py
+¦           alembic.exe
+¦           cffi-gen-src.exe
+¦           deactivate.bat
+¦           dotenv.exe
+¦           email_validator.exe
+¦           fastapi.exe
+¦           idna.exe
+¦           mako-render.exe
+¦           pydoc.bat
+¦           pyrsa-decrypt.exe
+¦           pyrsa-encrypt.exe
+¦           pyrsa-keygen.exe
+¦           pyrsa-priv2pub.exe
+¦           pyrsa-sign.exe
+¦           pyrsa-verify.exe
+¦           python.exe
+¦           pythonw.exe
+¦           uvicorn.exe
+¦           
++---alembic
+¦   ¦   env.py
+¦   ¦   README
+¦   ¦   script.py.mako
+¦   ¦   
+¦   +---versions
+¦   ¦   ¦   e0697f41ca0a_add_role_column_to_users.py
+¦   ¦   ¦   eaa911108555_create_user_table.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           e0697f41ca0a_add_role_column_to_users.cpython-313.pyc
+¦   ¦           eaa911108555_create_user_table.cpython-313.pyc
+¦   ¦           
+¦   +---__pycache__
+¦           env.cpython-313.pyc
+¦           
++---app
+¦   ¦   main.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---admin
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           
+¦   +---ai
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           
+¦   +---analytics
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           
+¦   +---api
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           
+¦   +---auth
+¦   ¦   ¦   dependencies.py
+¦   ¦   ¦   routes.py
+¦   ¦   ¦   schemas.py
+¦   ¦   ¦   security.py
+¦   ¦   ¦   service.py
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           dependencies.cpython-310.pyc
+¦   ¦           dependencies.cpython-313.pyc
+¦   ¦           routes.cpython-310.pyc
+¦   ¦           routes.cpython-313.pyc
+¦   ¦           schemas.cpython-310.pyc
+¦   ¦           schemas.cpython-313.pyc
+¦   ¦           security.cpython-310.pyc
+¦   ¦           security.cpython-313.pyc
+¦   ¦           service.cpython-310.pyc
+¦   ¦           service.cpython-313.pyc
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           __init__.cpython-313.pyc
+¦   ¦           
+¦   +---common
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           
+¦   +---config
+¦   ¦   ¦   settings.py
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           settings.cpython-310.pyc
+¦   ¦           settings.cpython-313.pyc
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           __init__.cpython-313.pyc
+¦   ¦           
+¦   +---core
+¦   +---database
+¦   ¦   ¦   base.py
+¦   ¦   ¦   session.py
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           base.cpython-310.pyc
+¦   ¦           base.cpython-313.pyc
+¦   ¦           session.cpython-310.pyc
+¦   ¦           session.cpython-313.pyc
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           __init__.cpython-313.pyc
+¦   ¦           
+¦   +---dependencies
+¦   +---exceptions
+¦   ¦   ¦   auth.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           auth.cpython-310.pyc
+¦   ¦           auth.cpython-313.pyc
+¦   ¦           
+¦   +---instagram
+¦   +---models
+¦   ¦   ¦   user.py
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           user.cpython-310.pyc
+¦   ¦           user.cpython-313.pyc
+¦   ¦           __init__.cpython-310.pyc
+¦   ¦           __init__.cpython-313.pyc
+¦   ¦           
+¦   +---planner
+¦   +---reports
+¦   +---__pycache__
+¦           main.cpython-310.pyc
+¦           main.cpython-313.pyc
+¦           __init__.cpython-310.pyc
+¦           __init__.cpython-313.pyc
+¦           
++---tests
